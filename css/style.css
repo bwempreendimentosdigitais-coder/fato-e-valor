@@ -300,6 +300,7 @@ main { padding: 32px 0 56px; }
 .page-shell li { margin-bottom: 8px; font-size: 1.02rem; }
 
 .brasil-card{background:#eef4ff;border:1px solid #c7d7f5;border-left:5px solid var(--navy);padding:22px 26px;border-radius:10px;margin:30px 0}.brasil-card h2{font-family:var(--font-serif);font-size:1.35rem;color:var(--navy);margin:0 0 10px}.brasil-card p{margin-bottom:0}
+.bolso-card{background:#fff7e8;border:1px solid #f0d9a8;border-left:5px solid #d97706;padding:22px 26px;border-radius:10px;margin:30px 0}.bolso-card h2{font-family:var(--font-serif);font-size:1.35rem;color:#92400e;margin:0 0 10px}.bolso-card p{margin-bottom:0}
 .impact-box {
   background: var(--accent-soft);
   border-left: 4px solid var(--accent);
