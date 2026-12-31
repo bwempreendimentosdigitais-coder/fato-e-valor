@@ -110,6 +110,14 @@ function renderArtigo(artigos) {
   ld.textContent = JSON.stringify(schema);
   document.head.appendChild(ld);
 
+  const paragrafos = artigo.conteudo.filter(p => !p.startsWith('COMO ISSO AFETA O BRASIL:'));
+  const brasilParagrafo = artigo.conteudo.find(p => p.startsWith('COMO ISSO AFETA O BRASIL:'));
+  const cardMeio = brasilParagrafo
+    ? `<div class="brasil-card"><h2>Como isso afeta o Brasil</h2><p>${brasilParagrafo.replace('COMO ISSO AFETA O BRASIL:','').trim()}</p></div>`
+    : (artigo.card_bolso ? `<div class="bolso-card"><h2>Como isso afeta o seu bolso</h2><p>${artigo.card_bolso}</p></div>` : '');
+  const meio = Math.ceil(paragrafos.length / 2);
+  const conteudoHtml = paragrafos.map((p, i) => `<p>${p}</p>` + (i === meio - 1 ? cardMeio : '')).join('');
+
   container.innerHTML = `
     <a class="back-link" href="index.html">← Voltar para a capa</a>
     <span class="badge">${artigo.editoria}</span>
@@ -121,9 +129,8 @@ function renderArtigo(artigos) {
       <figcaption class="meta" style="margin-top:8px;">${artigo.imagem_alt}</figcaption>
     </figure>
     <div class="article-content">
-      ${artigo.conteudo.map(p=>p.startsWith('COMO ISSO AFETA O BRASIL:')?`<div class="brasil-card"><h2>Como isso afeta o Brasil</h2><p>${p.replace('COMO ISSO AFETA O BRASIL:','').trim()}</p></div>`:`<p>${p}</p>`).join('')}
+      ${conteudoHtml}
     </div>
-    ${artigo.card_bolso?`<div class="bolso-card"><h2>Como isso afeta o seu bolso</h2><p>${artigo.card_bolso}</p></div>`:``}
     <div class="impact-box">
       <h2>O que muda na prática</h2>
       <p>${artigo.impacto_pratico}</p>
