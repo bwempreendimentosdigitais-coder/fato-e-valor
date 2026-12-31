@@ -1,0 +1,61 @@
+[
+  {
+    "id": 1,
+    "slug": "ibovespa-fecha-2026-168-mil-pontos-destaques-bolsa",
+    "editoria": "Mercados",
+    "titulo": "Ibovespa fecha 2026 aos 168 mil pontos: o que explicou o ano na Bolsa",
+    "subtitulo": "Desempenho de gigantes de commodities sustentou o índice, enquanto empresas mais sensíveis aos juros enfrentaram forte correção.",
+    "resumo": "Balanço do último pregão de 2026 mostra dispersão recorde entre as ações da B3 e aponta os setores no radar para 2027.",
+    "autor": "Redação Fato & Valor",
+    "data_publicacao": "2026-12-31T08:00:00-03:00",
+    "imagem": "assets/img/capa-padrao.jpg",
+    "imagem_alt": "Painel financeiro exibindo gráficos de ações em escritório moderno",
+    "destaque": true,
+    "tags": [
+      "Ibovespa",
+      "B3",
+      "Ações",
+      "Mercados",
+      "2027"
+    ],
+    "impacto_pratico": "Para quem investe em renda variável, o resultado de 2026 reforça a importância de equilibrar empresas geradoras de caixa com proteção contra juros elevados antes de rebalancear a carteira em janeiro.",
+    "conteudo": [
+      "O principal índice da Bolsa brasileira encerrou o último pregão de 2026 no patamar dos 168 mil pontos, coroando um ano marcado por forte seletividade entre os investidores locais e estrangeiros.",
+      "Enquanto companhias ligadas a energia e exportação seguraram o avanço do índice, setores dependentes de crédito doméstico sentiram o peso da taxa de juros ao longo dos últimos doze meses.",
+      "Analistas ouvidos pelo mercado destacam que a virada para 2027 exigirá atenção redobrada ao cenário fiscal e ao calendário de balanços do primeiro trimestre."
+    ],
+    "fontes": [
+      "InfoMoney",
+      "Valor Econômico"
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "leiloes-energia-2026-impacto-conta-de-luz-consumidor",
+    "editoria": "Economia & Bolso",
+    "titulo": "Leilões de energia somam bilhões em 2026 e pressionam conta de luz em 2027",
+    "subtitulo": "Contratações para garantir segurança no sistema elétrico acendem alerta sobre reajustes tarifários nos próximos anos.",
+    "resumo": "Entenda como os contratos firmados no setor elétrico chegam à fatura mensal das famílias e das pequenas empresas.",
+    "autor": "Redação Fato & Valor",
+    "data_publicacao": "2026-12-31T07:30:00-03:00",
+    "imagem": "assets/img/capa-padrao.jpg",
+    "imagem_alt": "Torres de transmissão de energia elétrica sob céu aberto ao amanhecer",
+    "destaque": false,
+    "tags": [
+      "Conta de luz",
+      "Energia",
+      "Inflação",
+      "Orçamento"
+    ],
+    "impacto_pratico": "Famílias e comércios devem prever margem extra no orçamento de 2027 para despesas fixas de energia e revisar equipamentos de alto consumo antes do verão avançar.",
+    "conteudo": [
+      "Os leilões de energia realizados ao longo de 2026 movimentaram cifras bilionárias para ampliar a capacidade de reserva e transmissão do sistema elétrico brasileiro.",
+      "Embora os investimentos reduzam o risco de apagões em períodos de calor extremo, especialistas do setor apontam que parte desses custos tende a ser repassada gradualmente às tarifas.",
+      "A definição dos índices anuais de cada distribuidora será acompanhada pela agência reguladora ao longo do primeiro semestre de 2027."
+    ],
+    "fontes": [
+      "CNN Brasil",
+      "Google Notícias"
+    ]
+  }
+]
