@@ -65,5 +65,5 @@
     </div>
   </footer>
   <script src="js/app.js?v=2"></script>
-</body>
+<script>document.getElementById("current-date").textContent=new Date().toLocaleDateString("pt-BR",{weekday:"long",day:"2-digit",month:"long",year:"numeric"}).replace(/^./,c=>c.toUpperCase());</script></body>
 </html>
