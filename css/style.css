@@ -377,3 +377,9 @@ main { padding: 32px 0 56px; }
 
 .ticker{display:flex;align-items:center;gap:10px;overflow:hidden;max-width:62%}.ticker-label{position:relative;z-index:3;flex:0 0 auto;background:#c0392b;color:#fff;font-weight:700;padding:2px 8px;border-radius:3px;font-size:.72rem;letter-spacing:.08em;box-shadow:10px 0 14px #07111f}.ticker-track{position:relative;z-index:1;display:inline-flex;gap:14px;white-space:nowrap;animation:ticker 45s linear infinite}.ticker-track a{color:inherit;text-decoration:none}.ticker:hover .ticker-track{position:relative;z-index:1;animation-play-state:paused}@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
+
+.cookie-bar{position:fixed;left:16px;right:16px;bottom:16px;z-index:999;background:#0f1e33;color:#e8eef7;border:1px solid rgba(255,255,255,.16);border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.28);padding:16px 18px;display:flex;gap:18px;align-items:center;justify-content:space-between;max-width:980px;margin:0 auto}
+.cookie-bar p{margin:0;font-size:.92rem;line-height:1.55}.cookie-bar a{color:#ffb26b;text-decoration:underline}
+.cookie-actions{display:flex;gap:10px;flex:0 0 auto}.cookie-actions button{border-radius:8px;padding:10px 18px;font-weight:700;cursor:pointer;border:1px solid rgba(255,255,255,.35)}
+.cookie-accept{background:#e86a17;color:#fff;border-color:#e86a17}.cookie-reject{background:transparent;color:#e8eef7}
+@media(max-width:640px){.cookie-bar{flex-direction:column;align-items:stretch}.cookie-actions button{flex:1}}
