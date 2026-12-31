@@ -57,6 +57,14 @@ for (const art of articles) {
     "publisher": { "@type": "Organization", "name": "Fato & Valor", "url": DOMAIN }
   };
 
+  const paragrafos = art.conteudo.filter(p => !p.startsWith('COMO ISSO AFETA O BRASIL:'));
+  const brasilParagrafo = art.conteudo.find(p => p.startsWith('COMO ISSO AFETA O BRASIL:'));
+  const cardMeio = brasilParagrafo
+    ? `<div class="brasil-card"><h2>Como isso afeta o Brasil</h2><p>${escapeHtml(brasilParagrafo.replace('COMO ISSO AFETA O BRASIL:','').trim())}</p></div>`
+    : (art.card_bolso ? `<div class="bolso-card"><h2>Como isso afeta o seu bolso</h2><p>${escapeHtml(art.card_bolso)}</p></div>` : '');
+  const meio = Math.ceil(paragrafos.length / 2);
+  const conteudoHtml = paragrafos.map((p, i) => `<p>${escapeHtml(p)}</p>` + (i === meio - 1 ? '\n        ' + cardMeio : '')).join('\n        ');
+
   const html = `<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -74,7 +82,7 @@ for (const art of articles) {
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=4">
+  <link rel="stylesheet" href="../css/style.css?v=6">
   <script type="application/ld+json">${JSON.stringify(schema)}</script>
 </head>
 <body>
@@ -113,9 +121,8 @@ for (const art of articles) {
         <figcaption class="meta" style="margin-top:8px;">${escapeHtml(art.imagem_alt)}</figcaption>
       </figure>
       <div class="article-content">
-        ${art.conteudo.map(p=>p.startsWith('COMO ISSO AFETA O BRASIL:')?`<div class="brasil-card"><h2>Como isso afeta o Brasil</h2><p>${escapeHtml(p.replace('COMO ISSO AFETA O BRASIL:','').trim())}</p></div>`:`<p>${escapeHtml(p)}</p>`).join('\n        ')}
+        ${conteudoHtml}
       </div>
-      ${art.card_bolso?`<div class="bolso-card"><h2>Como isso afeta o seu bolso</h2><p>${escapeHtml(art.card_bolso)}</p></div>`:``}
       <div class="impact-box">
         <h2>O que muda na prática</h2>
         <p>${escapeHtml(art.impacto_pratico)}</p>
