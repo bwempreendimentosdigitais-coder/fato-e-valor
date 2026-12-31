@@ -48,7 +48,8 @@ function renderHome(artigos, filtro = 'Todas') {
   `;
 
   gridEl.innerHTML = demais.map(item => `
-    <a class="card" href="artigo.html?slug=${encodeURIComponent(item.slug)}">
+    <a class="card" href="artigo.html?slug=${encodeURIComponent(item.slug)}" style="overflow:hidden;">
+      <img src="${item.imagem}" alt="${item.imagem_alt}" loading="lazy" style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block;" onerror="this.style.display='none'">
       <div class="card-body">
         <span class="badge">${item.editoria}</span>
         <h2>${item.titulo}</h2>
@@ -74,11 +75,16 @@ function renderArtigo(artigos) {
 
   document.title = `${artigo.titulo} | Fato & Valor`;
 
+  const imagemAbsoluta = artigo.imagem
+    ? new URL(artigo.imagem, window.location.href).href
+    : '';
+
   const schema = {
     "@context": "https://schema.org",
     "@type": "NewsArticle",
     "headline": artigo.titulo,
     "description": artigo.subtitulo,
+    "image": imagemAbsoluta ? [imagemAbsoluta] : [],
     "datePublished": artigo.data_publicacao,
     "author": { "@type": "Organization", "name": "Fato & Valor" },
     "publisher": { "@type": "Organization", "name": "Fato & Valor" }
@@ -93,7 +99,11 @@ function renderArtigo(artigos) {
     <span class="badge">${artigo.editoria}</span>
     <h1>${artigo.titulo}</h1>
     <p class="article-subtitle">${artigo.subtitulo}</p>
-    <div class="meta" style="margin-bottom:24px;">Por ${artigo.autor} • ${formatarData(artigo.data_publicacao)}</div>
+    <div class="meta" style="margin-bottom:20px;">Por ${artigo.autor} • ${formatarData(artigo.data_publicacao)}</div>
+    <figure style="margin:0 0 24px 0;">
+      <img src="${artigo.imagem}" alt="${artigo.imagem_alt}" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;display:block;" onerror="this.parentElement.style.display='none'">
+      <figcaption class="meta" style="margin-top:8px;">${artigo.imagem_alt}</figcaption>
+    </figure>
     <div class="article-content">
       ${artigo.conteudo.map(p => `<p>${p}</p>`).join('')}
     </div>
