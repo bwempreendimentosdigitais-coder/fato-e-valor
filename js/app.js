@@ -15,6 +15,18 @@ function formatarData(iso) {
   });
 }
 
+function atualizarDataTopo() {
+  const el = document.getElementById('current-date');
+  if (!el) return;
+  const hoje = new Date().toLocaleDateString('pt-BR', {
+    weekday: 'long',
+    day: '2-digit',
+    month: 'long',
+    year: 'numeric'
+  });
+  el.textContent = hoje.charAt(0).toUpperCase() + hoje.slice(1);
+}
+
 function urlArtigo(slug) {
   return `artigos/${encodeURIComponent(slug)}.html`;
 }
@@ -120,6 +132,7 @@ function renderArtigo(artigos) {
 }
 
 document.addEventListener('DOMContentLoaded', async () => {
+  atualizarDataTopo();
   try {
     const artigos = await carregarArtigos();
     const params = new URLSearchParams(window.location.search);
