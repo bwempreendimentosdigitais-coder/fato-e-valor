@@ -138,7 +138,7 @@ for (const art of articles) {
       <div>
         <div class="brand footer-brand">Fato <span>&amp;</span> Valor</div>
         <p class="footer-desc">Portal diário independente de jornalismo econômico, atualidades e análise prática sobre o impacto das decisões no Brasil e no mundo.</p>
-        <p class="footer-meta">Guarujá, SP • <a href="sobre.html">Expediente</a></p>
+        <p class="footer-meta">Guarujá, SP • <a href="../sobre.html">Expediente</a></p>
       </div>
       <div>
         <h3>Institucional</h3>
