@@ -201,7 +201,8 @@
     ],
     "fontes": [
       "Caixa, Agência Brasil, Reuters — links nas matérias do dia"
-    ]
+    ],
+    "card_bolso": "Dois prazos para hoje: Mega da Virada até as 22h e atenção à chuva na virada no litoral paulista. Para janeiro, guarde três números: Bolsa em alta forte em 2026, conta de luz sob pressão em 2027 e calor prolongado aumentando o gasto com energia."
   },
   {
     "id": 6,
@@ -241,7 +242,8 @@
     ],
     "fontes": [
       "<a href=\"https://economia.uol.com.br/noticias/redacao/2026/12/31/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-ate-2042.ghtm\" target=\"_blank\" rel=\"noopener\">UOL/Reuters</a>"
-    ]
+    ],
+    "card_bolso": "Para quem pensa em comprar carro em 2027, a briga pode ficar boa: com os EUA fechados até 2042, montadoras chinesas tendem a disputar ainda mais o Brasil e pressionar preços. Mas fique de olho em imposto de importação novo, que pode encarecer justamente esses modelos."
   },
   {
     "id": 5,
@@ -282,7 +284,8 @@
     "fontes": [
       "INMET/Defesa Civil — orientações oficiais",
       "<a href=\"https://weather.com/br/sao-paulo/city/sao-paulo/hourbyhour\" target=\"_blank\" rel=\"noopener\">Weather.com</a>"
-    ]
+    ],
+    "card_bolso": "Se você está no Sul ou no litoral de SP, o risco imediato não é dinheiro: é chuva forte, alagamento e queda de energia na virada. Em SP capital, calor de até 37,4°C faz o ar-condicionado trabalhar mais — e cada hora a mais aparece na conta de luz de janeiro."
   },
   {
     "id": 4,
@@ -319,7 +322,8 @@
     ],
     "fontes": [
       "<a href=\"https://minasempauta.com.br/noticia/72680/lula-diz-que-buscara-posto-para-marina-silva-a-nivel-internacional\" target=\"_blank\" rel=\"noopener\">Agência Brasil via Minas em Pauta</a>"
-    ]
+    ],
+    "card_bolso": "Troca de ministro não muda seu salário amanhã, mas pode mexer no dólar e nos juros se o mercado achar que as contas do governo vão piorar. Na prática: quem tem dívida cara deve acompanhar; quem vai financiar casa ou carro, compare a taxa antes de assinar em 2027."
   },
   {
     "id": 3,
@@ -356,7 +360,8 @@
     ],
     "fontes": [
       "<a href=\"https://caixanoticias.caixa.gov.br/Paginas/Not%C3%ADcias/2026/11-NOVEMBRO/Premio-da-Mega-da-Virada-2026-deve-ultrapassar-R-1-bilhao.aspx\" target=\"_blank\" rel=\"noopener\">Caixa</a>"
-    ]
+    ],
+    "card_bolso": "Quer apostar? O prazo que vale é hoje, 31/12, às 22h para jogo individual no app ou na lotérica. Amanhã de manhã, só cota de bolão pelo portal até as 9h. Prêmio estimado acima de R$ 1 bilhão não muda a chance: continue apostando só o que não faz falta."
   },
   {
     "id": 2,
@@ -393,7 +398,8 @@
     "fontes": [
       "<a href=\"https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/leiloes-de-energia-existente-a-1-a-2-e-a-3-movimentam-cerca-de-r-14-25-bi-e-reforcam-a-atratividade-do-setor-eletrico\" target=\"_blank\" rel=\"noopener\">MME</a>",
       "<a href=\"https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/leiloes-de-energia-existente-sao-encerrados-com-a-contratacao-de-2-859-7-mw-medios\" target=\"_blank\" rel=\"noopener\">ANEEL</a>"
-    ]
+    ],
+    "card_bolso": "Prepare o bolso para a conta de luz de 2027. Os leilões garantiram energia, mas contratos mais caros podem aparecer na tarifa. Em casa, o que mais pesa é ar-condicionado, chuveiro elétrico e geladeira velha. Trocar lâmpada ajuda pouco; revisar esses três ajuda de verdade."
   },
   {
     "id": 1,
@@ -431,6 +437,7 @@
     "fontes": [
       "<a href=\"https://www.reuters.com/pt/economia/SKSXB72TQFINNHM2EWUKBIXPTE-2026-12-30/\" target=\"_blank\" rel=\"noopener\">Reuters</a>",
       "<a href=\"https://borainvestir.b3.com.br/noticias/mercado/ibovespa-b3-fica-perto-da-estabilidade-no-ultimo-pregao-do-ano-e-fecha-2026-com-valorizacao-de-471-dolar-vai-a-r-572/\" target=\"_blank\" rel=\"noopener\">B3</a>"
-    ]
+    ],
+    "card_bolso": "Se você tem dinheiro na Bolsa ou em fundo de ações, 2026 foi ano de ganho forte: o Ibovespa fechou perto dos 168 mil pontos. Isso não quer dizer que 2027 repete. Antes de colocar mais dinheiro, veja se sua reserva de emergência está separada e não concentre tudo em poucas empresas."
   }
 ]
