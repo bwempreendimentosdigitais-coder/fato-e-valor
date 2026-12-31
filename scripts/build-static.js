@@ -53,7 +53,7 @@ for (const art of articles) {
     "image": [imgUrl],
     "datePublished": art.data_publicacao,
     "dateModified": art.data_publicacao,
-    "author": { "@type": "Person", "name": art.autor || "Davi Costa" },
+    "author": { "@type": "Person", "name": art.autor || "D. P. Costa" },
     "publisher": { "@type": "Organization", "name": "Fato & Valor", "url": DOMAIN }
   };
 
@@ -119,7 +119,7 @@ for (const art of articles) {
         <h2>O que muda na prática</h2>
         <p>${escapeHtml(art.impacto_pratico)}</p>
       </div>
-      <div class="meta">Fontes consultadas: ${escapeHtml((art.fontes || []).join(', '))}</div>
+      <div class="meta">Fontes consultadas: ${(art.fontes || []).join(', ')}</div>
     </article>
   </main>
 
