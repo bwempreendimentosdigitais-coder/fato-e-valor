@@ -15,6 +15,10 @@ function formatarData(iso) {
   });
 }
 
+function urlArtigo(slug) {
+  return `artigos/${encodeURIComponent(slug)}.html`;
+}
+
 function renderHome(artigos, filtro = 'Todas') {
   const heroEl = document.getElementById('hero-section');
   const gridEl = document.getElementById('news-grid');
@@ -34,7 +38,7 @@ function renderHome(artigos, filtro = 'Todas') {
   const demais = filtrados.filter(a => a.slug !== destaque.slug);
 
   heroEl.innerHTML = `
-    <a class="hero-card" href="artigo.html?slug=${encodeURIComponent(destaque.slug)}">
+    <a class="hero-card" href="${urlArtigo(destaque.slug)}">
       <div class="hero-media">
         <img src="${destaque.imagem}" alt="${destaque.imagem_alt}" onerror="this.style.display='none'">
       </div>
@@ -48,13 +52,13 @@ function renderHome(artigos, filtro = 'Todas') {
   `;
 
   gridEl.innerHTML = demais.map(item => `
-    <a class="card" href="artigo.html?slug=${encodeURIComponent(item.slug)}" style="overflow:hidden;">
+    <a class="card" href="${urlArtigo(item.slug)}">
       <img src="${item.imagem}" alt="${item.imagem_alt}" loading="lazy" style="width:100%;aspect-ratio:16/9;object-fit:cover;display:block;" onerror="this.style.display='none'">
       <div class="card-body">
         <span class="badge">${item.editoria}</span>
         <h2>${item.titulo}</h2>
         <p>${item.resumo}</p>
-        <div class="meta">${formatarData(item.data_publicacao)}</div>
+        <div class="meta">${item.autor} • ${formatarData(item.data_publicacao)}</div>
       </div>
     </a>
   `).join('');
@@ -76,7 +80,7 @@ function renderArtigo(artigos) {
   document.title = `${artigo.titulo} | Fato & Valor`;
 
   const imagemAbsoluta = artigo.imagem
-    ? new URL(artigo.imagem, window.location.href).href
+    ? `https://fatoevalor.com.br/${artigo.imagem.replace(/^\//, '')}`
     : '';
 
   const schema = {
@@ -86,8 +90,8 @@ function renderArtigo(artigos) {
     "description": artigo.subtitulo,
     "image": imagemAbsoluta ? [imagemAbsoluta] : [],
     "datePublished": artigo.data_publicacao,
-    "author": { "@type": "Organization", "name": "Fato & Valor" },
-    "publisher": { "@type": "Organization", "name": "Fato & Valor" }
+    "author": { "@type": "Person", "name": artigo.autor || "Davi Costa" },
+    "publisher": { "@type": "Organization", "name": "Fato & Valor", "url": "https://fatoevalor.com.br" }
   };
   const ld = document.createElement('script');
   ld.type = 'application/ld+json';
@@ -118,10 +122,17 @@ function renderArtigo(artigos) {
 document.addEventListener('DOMContentLoaded', async () => {
   try {
     const artigos = await carregarArtigos();
-    renderHome(artigos);
+    const params = new URLSearchParams(window.location.search);
+    const editoriaInicial = params.get('editoria') || 'Todas';
+
+    renderHome(artigos, editoriaInicial);
     renderArtigo(artigos);
 
-    document.querySelectorAll('.nav-btn').forEach(btn => {
+    document.querySelectorAll('.nav-btn[data-editoria]').forEach(btn => {
+      if (btn.dataset.editoria === editoriaInicial) {
+        document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      }
       btn.addEventListener('click', () => {
         document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
