@@ -1,5 +1,125 @@
 [
   {
+    "id": 12,
+    "slug": "divida-bruta-836-pib-juros-123-trilhao-2027",
+    "editoria": "Economia & Bolso",
+    "titulo": "Dívida bruta chega a 83,6% do PIB e juros somam R$ 1,23 trilhão: o que isso cobra de 2027",
+    "subtitulo": "Banco Central mostra dívida no maior nível desde março de 2021; conta de juros, não o gasto do mês, é quem empurra o endividamento.",
+    "resumo": "Dívida bruta de R$ 11,38 trilhões em novembro pressiona Selic, dólar e crédito em 2027.",
+    "autor": "D. P. Costa",
+    "data_publicacao": "2026-12-31T16:40:00-03:00",
+    "imagem": "assets/img/ibovespa-2026.webp",
+    "imagem_alt": "Painéis financeiros e gráficos de mercado representando juros e dívida pública",
+    "destaque": true,
+    "tags": [
+      "Dívida pública",
+      "Banco Central",
+      "Selic",
+      "Juros",
+      "PIB"
+    ],
+    "impacto_pratico": "Em 2027, acompanhe três sinais antes de assumir dívida longa: trajetória da Selic, dólar e resultado primário mensal. Se os juros continuarem altos, financiamento e cartão seguirão caros; quem tem reserva em renda fixa pós-fixada tende a ser remunerado, mas precisa separar esse ganho do risco de inflação e impostos.",
+    "card_bolso": "Pense assim: para cada R$ 100 que o Brasil produz em um ano, o governo deve R$ 83,60. Só de juros foram R$ 1,23 trilhão em 12 meses. Isso ajuda a manter a Selic alta — e juro alto encarece financiamento, cartão e empréstimo para você, embora remunere melhor quem tem dinheiro aplicado.",
+    "conteudo": [
+      "A dívida bruta do governo geral chegou a 83,6% do Produto Interno Bruto em novembro de 2026, o maior nível desde março de 2021, segundo as estatísticas fiscais divulgadas pelo Banco Central em 30 de dezembro. Em dinheiro, são cerca de R$ 11,38 trilhões. O indicador subiu 0,3 ponto percentual em relação a outubro e resume o tamanho do estoque de obrigações da União, dos estados, dos municípios e do INSS em comparação com tudo o que a economia brasileira produz em um ano.",
+      "O número que explica a subida não está apenas no gasto corrente do mês. Em novembro, o setor público consolidado teve déficit primário de R$ 12,4 bilhões, resultado que compara receitas e despesas antes do pagamento de juros. Quando os juros entram na conta, o déficit nominal salta para R$ 113,4 bilhões no mês. A diferença entre os dois resultados mostra onde está a pressão: o Brasil não está apenas gastando um pouco mais do que arrecada antes dos juros; ele carrega uma fatura financeira muito maior sobre um estoque de dívida já elevado.",
+      "Nos 12 meses encerrados em novembro, os juros nominais somaram R$ 1,230 trilhão, equivalentes a 9,04% do PIB. No período anterior, eram R$ 1,216 trilhão. O déficit primário acumulado foi de R$ 51,4 bilhões, ou 0,38% do PIB, enquanto o déficit nominal chegou a R$ 1,281 trilhão, 9,41% do PIB. Em linguagem simples, quase toda a piora anual das contas veio do custo de carregar a dívida, não de um rombo primário da mesma magnitude. É a diferença entre dever muito e dever muito pagando caro.",
+      "A Selic em 13,75% ao ano é peça central dessa engrenagem. A taxa básica serve para conter a inflação, mas também remunera parte relevante dos títulos públicos e influencia o custo de refinanciar vencimentos. Quando o juro básico permanece alto por muito tempo, o Tesouro precisa oferecer retorno elevado para rolar a dívida, e o estoque cresce mesmo sem uma expansão equivalente de serviços ou investimentos. O Banco Central apontou que os juros nominais acrescentaram 0,7 ponto percentual do PIB à dívida em novembro, enquanto a desvalorização do real somou outro 0,1 ponto, parcialmente compensados por outros fatores.",
+      "Isso não significa que o país esteja automaticamente insolvente ou que uma crise seja inevitável. Dívida pública é administrável quando a economia cresce, a arrecadação acompanha, os prazos são longos e o governo apresenta trajetória crível de resultados primários. O problema é a combinação: dívida alta, juro alto, crescimento limitado e déficit primário persistente reduzem a margem para reagir a choques. Se vier uma recessão, uma crise externa ou uma alta inesperada do dólar, o governo terá menos espaço para gastar sem piorar ainda mais o custo do financiamento.",
+      "Para o mercado, a leitura é direta. Investidores cobram prêmio maior para financiar um Estado cuja dívida sobe rápido, e esse prêmio aparece nos juros de longo prazo. Juros longos elevados encarecem crédito imobiliário, financiamento de veículos, capital de giro das empresas e até a rolagem de dívidas de estados e municípios. Também pressionam a Bolsa, porque empresas dependentes de crédito e consumo enfrentam custo financeiro maior e clientes mais cautelosos. Não por acaso, o Ibovespa fechou 2026 com ganho modesto de 4,33%, apesar de ter alcançado patamares muito superiores ao longo do ano.",
+      "Há, porém, um outro lado que precisa ser dito com honestidade: os R$ 1,23 trilhão de juros não desaparecem no ar. Eles são pagos a quem empresta ao governo — bancos, fundos de investimento, fundos de pensão, seguradoras e também pessoas físicas que compram títulos no Tesouro Direto. Para o poupador, juro alto pode significar rendimento relevante na renda fixa. Para o tomador de crédito e para o contribuinte, significa custo. A mesma Selic que remunera a reserva de uma família encarece o financiamento da casa de outra e consome orçamento que poderia ir para saúde, educação, segurança ou investimento.",
+      "O Tesouro projeta dívida bruta de 83,8% do PIB no fechamento de 2026, apenas 0,2 ponto acima de novembro. O dado final do ano deve sair no fim de janeiro. Mais importante que esse fechamento será a trajetória de 2027: se o resultado primário melhorar e a inflação permitir redução gradual da Selic, o ritmo de crescimento da dívida pode diminuir. Se, ao contrário, o gasto primário escapar e o Banco Central precisar manter juros elevados, a conta continuará crescendo por inércia financeira.",
+      "A discussão fiscal costuma ser travada com slogans, mas o dado de novembro pede precisão. Cortar despesa sem olhar juros não resolve sozinho; baixar juros sem credibilidade inflacionária também não. O caminho sustentável combina resultado primário consistente, crescimento econômico, previsibilidade das regras e redução do custo de financiamento. Sem essa combinação, cada ano começa com uma fatura maior herdada do ano anterior, e o orçamento público passa a trabalhar primeiro para o passado, só depois para o presente.",
+      "Para o leitor, o indicador deve entrar no radar como termômetro de 2027. Dívida em 83,6% do PIB não muda o preço do supermercado amanhã, mas influencia o ambiente que define dólar, juros, crédito e emprego nos próximos meses. É por isso que um número aparentemente distante de Brasília chega à parcela do financiamento, ao limite do cartão e à decisão de uma empresa de contratar ou esperar.",
+      "Em resumo, o dado não pede pânico, pede acompanhamento. Dívida alta com juro alto é uma combinação que cobra disciplina de governo, empresas e famílias ao mesmo tempo, porque reduz o espaço para erro em todos os orçamentos."
+    ],
+    "fontes": [
+      "<a href=\"https://www.reuters.com/pt/economia/F5NM57I4DZN5NNZ5BQI3VUXBOU-2026-12-30/\" target=\"_blank\" rel=\"noopener\">Reuters</a>",
+      "<a href=\"https://gazetadoparana.com.br/publico/brasil-termina-2026-com-emprego-recorde-divida-em-alta-e-economia-em-desaceleracao\" target=\"_blank\" rel=\"noopener\">Gazeta do Paraná</a>",
+      "<a href=\"https://melhorinvestimento.net/noticias/divida-bruta-novembro-2026\" target=\"_blank\" rel=\"noopener\">Melhor Investimento</a>"
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "cmn-minha-casa-minha-vida-faixa-3-juros-credito-aereas",
+    "editoria": "Economia & Bolso",
+    "titulo": "CMN reduz juros do Minha Casa, Minha Vida na Faixa 3 e libera R$ 3 bilhões para aéreas",
+    "subtitulo": "Famílias com renda de R$ 5 mil a R$ 7,6 mil terão taxa de até 7,5% ao ano no Fundo Social; aéreas terão crédito de capital de giro em 2027.",
+    "resumo": "Decisões do CMN mexem com financiamento da casa própria e caixa das companhias aéreas.",
+    "autor": "D. P. Costa",
+    "data_publicacao": "2026-12-31T16:45:00-03:00",
+    "imagem": "assets/img/reforma-ministerial.webp",
+    "imagem_alt": "Autoridades do governo federal em reunião oficial sobre crédito e habitação",
+    "destaque": false,
+    "tags": [
+      "Minha Casa Minha Vida",
+      "CMN",
+      "Habitação",
+      "Companhias aéreas",
+      "Crédito"
+    ],
+    "impacto_pratico": "Quem ganha entre R$ 5.000,01 e R$ 7.600 deve pedir simulação nova antes de assinar, comparando taxa nominal, seguros, tarifas e custo efetivo total. Para passagens, não conte com queda automática: o crédito às aéreas é capital de giro reembolsável, não subsídio direto ao bilhete.",
+    "card_bolso": "Se a renda da sua família fica entre R$ 5 mil e R$ 7,6 mil, o juro da casa pode cair de 8,16% para 7,5% ao ano — ou para 7% se você for cotista do FGTS. Em financiamento longo, isso reduz a parcela ou permite comprar imóvel um pouco melhor. Já os R$ 3 bilhões para aéreas ajudam as empresas a operar, mas não garantem passagem mais barata.",
+    "conteudo": [
+      "O Conselho Monetário Nacional aprovou duas medidas de crédito que atingem diretamente o bolso e a mobilidade dos brasileiros em 2027. A primeira reduz os juros de parte dos financiamentos do Minha Casa, Minha Vida com recursos do Fundo Social. A segunda define as regras de uma linha de até R$ 3 bilhões para capital de giro das companhias aéreas. As decisões foram tomadas em reunião extraordinária na quarta-feira, 30 de dezembro, e mostram o governo usando crédito direcionado para aliviar dois gargalos: moradia da classe média baixa e caixa das empresas de aviação.",
+      "No Minha Casa, Minha Vida, a mudança vale para famílias da Faixa 3 com renda bruta mensal entre R$ 5.000,01 e R$ 7.600,00. Para quem não é cotista do FGTS, a taxa nominal cai de 8,16% para 7,50% ao ano. Para cotistas — trabalhadores com conta vinculada e pelo menos três anos de trabalho no regime do FGTS — a taxa passa de 7,66% para 7,00% ao ano. A redução é de 0,66 ponto percentual nos dois casos. Famílias com renda entre R$ 7.600,01 e R$ 9.600,00, teto da Faixa 3, não tiveram alteração.",
+      "Segundo o Ministério da Fazenda, a medida estende ao Fundo Social as condições aprovadas em 17 de dezembro pelo Conselho Curador do FGTS. O objetivo é evitar que famílias do mesmo perfil paguem juros diferentes apenas porque o financiamento saiu de uma fonte ou de outra. A Resolução CMN nº 5.363 formaliza a mudança. Na composição da taxa, a remuneração do Fundo Social cai para 5,34% ao ano nessa subfaixa, somada à remuneração da instituição financeira, limitada a 2,16% ao ano, além do desconto de 0,5 ponto para cotista do FGTS quando aplicável.",
+      "Uma queda de 0,66 ponto percentual parece pequena no papel, mas em financiamento habitacional de 30 anos ela tem peso. Juros compostos incidem mês após mês sobre saldo devedor alto; por isso, reduzir a taxa pode diminuir a parcela, encurtar o prazo ou aumentar o valor de imóvel que cabe na renda familiar. O efeito exato depende de entrada, valor financiado, sistema de amortização, seguros e tarifas. Por isso, a comparação correta não é apenas olhar a taxa anunciada: é pedir o Custo Efetivo Total e a tabela completa de parcelas antes de assinar.",
+      "Também é importante não transformar a notícia em promessa automática. Taxa menor não aprova crédito sozinha. Banco continua avaliando renda, comprometimento mensal, histórico, avaliação do imóvel e documentação. Contratos já assinados não são reescritos pela resolução; quem já financiou precisa verificar se há portabilidade ou renegociação vantajosa, considerando custos. Para quem estava prestes a fechar, a orientação prática é refazer a simulação com a nova condição e comparar com a proposta anterior, item por item.",
+      "A segunda decisão trata das companhias aéreas. O CMN definiu regras para linha de crédito de até R$ 3 bilhões em 2027, destinada a capital de giro — despesas do dia a dia, como combustível, salários e fornecedores. A linha foi criada pela Medida Provisória nº 1.404/2026 e regulamentada pela Resolução CMN nº 5.365. O Ministério da Fazenda afirma que o objetivo é ajudar as empresas a manter operações diante da alta de custos, principalmente do combustível de aviação, pressionado pelo conflito no Oriente Médio ao longo de 2026.",
+      "Pelas regras, empresas ou grupos com mais de 5% do mercado doméstico poderão contratar até R$ 972 milhões cada. As demais dividirão até R$ 84 milhões, com limites individuais conforme faturamento de 2026 ou previsão de caixa. Empresas ainda em certificação na Agência Nacional de Aviação Civil também poderão pedir, mas só recebem depois de certificadas. Os financiamentos terão juros equivalentes à taxa média do CDI e deverão ser totalmente pagos até 17 de dezembro de 2027. O Banco do Brasil operará a linha, e o risco dos empréstimos será da União.",
+      "Esse desenho merece leitura cuidadosa. Não é doação: é financiamento reembolsável, com juros e prazo curto. Ao mesmo tempo, o risco ficar com a União significa que, se uma empresa não pagar, o prejuízo pode cair no contribuinte. A justificativa oficial é evitar ruptura de conectividade aérea, preservar rotas e empregos e impedir que uma crise de caixa vire cancelamento em massa. A contrapartida que o cidadão deve cobrar é transparência: quem pegou, quanto pegou, pagou em dia e manteve quais rotas e empregos.",
+      "Para o passageiro, o efeito não é automático. Crédito de capital de giro pode evitar corte de voos e dar fôlego para renegociar custos, mas passagem depende de combustível, câmbio, concorrência, ocupação, taxas aeroportuárias e estratégia comercial. Se o petróleo continuar subindo e o dólar permanecer alto, a empresa pode usar o crédito apenas para sobreviver, sem reduzir tarifa. Portanto, a notícia é positiva para estabilidade do setor, mas não deve ser vendida como garantia de bilhete barato em 2027.",
+      "Juntas, as duas medidas revelam uma escolha de política econômica: usar fundos e garantias públicas para baratear crédito em setores considerados estratégicos. Isso pode ser legítimo quando há retorno social claro — moradia para famílias que não acessam crédito barato e manutenção de transporte aéreo em país continental. Mas cada real direcionado tem custo de oportunidade e risco fiscal, especialmente num momento em que a dívida bruta está em 83,6% do PIB. O teste de 2027 será prático: mais famílias conseguindo financiar sem se endividar além da conta e aéreas operando sem transformar socorro temporário em dependência permanente.",
+      "Para quem pretende financiar imóvel ou viajar em 2027, a lição é comparar condições reais, não apenas manchetes. Crédito direcionado ajuda quando chega na ponta com preço menor e contrato claro; fora isso, vira apenas anúncio."
+    ],
+    "fontes": [
+      "<a href=\"https://www.reuters.com/pt/economia/VYFDBX4CJBKT7CQZ3ZTZHRK6KA-2026-12-30/\" target=\"_blank\" rel=\"noopener\">Reuters</a>",
+      "<a href=\"https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/cmn-define-regras-de-linha-de-credito-de-ate-r-3-bilhoes-para-empresas-aereas-em-2027\" target=\"_blank\" rel=\"noopener\">Ministério da Fazenda</a>",
+      "<a href=\"https://www.gov.br/portos-e-aeroportos/pt-br/assuntos/noticias/2026/12/setor-aereo-tera-credito-de-ate-r-3-bilhoes-e-medidas-para-aliviar-custos-operacionais-1\" target=\"_blank\" rel=\"noopener\">Ministério de Portos e Aeroportos</a>"
+    ]
+  },
+  {
+    "id": 14,
+    "slug": "petroleo-brent-sobe-4-mar-vermelho-ira-impacto-brasil",
+    "editoria": "Brasil & Mundo",
+    "regiao": "Oriente Médio",
+    "titulo": "Petróleo Brent sobe mais de 4% com tensão no Mar Vermelho e risco de ataque ao Irã",
+    "subtitulo": "Brent chegou a US$ 87,96 após relatos de possível nova ofensiva dos EUA e ataques houthis; gasolina, diesel e Petrobras entram no radar.",
+    "resumo": "Alta do petróleo no último dia de 2026 pressiona combustíveis e inflação no Brasil.",
+    "autor": "D. P. Costa",
+    "data_publicacao": "2026-12-31T16:50:00-03:00",
+    "imagem": "assets/img/petrobras-africa-reservas.webp",
+    "imagem_alt": "Plataforma de petróleo no mar representando produção e tensão no mercado de energia",
+    "destaque": false,
+    "tags": [
+      "Petróleo",
+      "Brent",
+      "Irã",
+      "Mar Vermelho",
+      "Petrobras"
+    ],
+    "impacto_pratico": "Não antecipe compra de combustível por pânico, mas acompanhe Brent e dólar na reabertura dos mercados. Se a alta se sustentar acima de US$ 90, cresce a pressão sobre gasolina, diesel, frete e passagens aéreas; empresas dependentes de transporte devem revisar custos e prazos de repasse.",
+    "conteudo": [
+      "O petróleo voltou a subir forte no último dia de 2026. Os futuros do Brent, referência internacional, avançaram mais de 4% na quinta-feira, 31 de dezembro, depois que o New York Times relatou que o presidente dos Estados Unidos, Donald Trump, avalia uma nova rodada de ataques ao Irã. No início da sessão europeia, o Brent subia US$ 3,64, ou 4,3%, para US$ 87,96 o barril, enquanto o WTI americano avançava 4,6%, para US$ 79,86. Relatos posteriores indicaram cotações ainda maiores ao longo do dia, em mercado de liquidez reduzida pelo feriado.",
+      "A alta não nasceu de um fato isolado. Autoridades sauditas emitiram alerta de perigo após ameaça dos houthis, grupo do Iêmen alinhado ao Irã, que afirmou ter atacado alvos na Arábia Saudita e orientado evacuação de uma torre em Riad. Também houve relato de projétil atingindo instalação ligada à Aramco. O episódio reacende o temor sobre rotas do Mar Vermelho e sobre a segurança de infraestrutura energética no Golfo, região por onde passa parcela decisiva do petróleo e do gás consumidos no mundo.",
+      "O pano de fundo é o Estreito de Ormuz. Por ali transita cerca de um quinto do petróleo transportado por mar no planeta. Qualquer ameaça crível de bloqueio, minas, ataques a navios ou retaliação contra instalações pode elevar o prêmio de risco embutido no preço do barril. Mesmo quando o fluxo físico não é interrompido, seguradoras, armadores e compradores passam a cobrar mais caro para operar na região. É esse medo precificado — não apenas a falta imediata de petróleo — que faz o Brent saltar em poucas horas.",
+      "Segundo os relatos, Trump se reuniu com sua equipe de segurança nacional e ainda não tomou decisão final. Essa distinção importa: mercado reage a probabilidade, não apenas a fato consumado. Se a ofensiva não ocorrer e a navegação seguir, parte da alta pode devolver. Se houver ataque e resposta iraniana contra navios ou instalações, o movimento pode acelerar. Em fim de ano, com muitos operadores fora e bolsas fechando, oscilações tendem a ser maiores porque há menos liquidez para absorver ordens.",
+      "O Brent vinha de fechamento a US$ 87,03 na quarta-feira, já em patamar elevado para os padrões recentes, e caminha para forte ganho anual. Isso significa que o choque de 31 de dezembro não parte de um preço baixo; ele se soma a um ano em que energia já pressionou inflação, custos de transporte e contas externas de países importadores. Para economias emergentes, petróleo caro costuma vir acompanhado de dólar forte e juros externos altos, combinação que aperta o financiamento e encarece importações.",
+      "COMO ISSO AFETA O BRASIL: O Brasil é produtor e exportador de petróleo, mas não está blindado. Brent mais alto tende a valorizar Petrobras e receitas de royalties, ao mesmo tempo em que pressiona gasolina, diesel, querosene de aviação, frete rodoviário e alimentos transportados por longas distâncias. Como o país ainda importa derivados e o preço interno sofre influência de câmbio e paridade internacional, a alta externa pode chegar ao posto e à prateleira se for sustentada. Para o governo, surge o dilema entre deixar o preço refletir o mercado, com impacto inflacionário, ou segurar reajustes e transferir o custo para Petrobras, Tesouro ou futuro.",
+      "O canal mais rápido para o brasileiro é o transporte. Diesel mais caro encarece caminhão, ônibus, entrega e custo de produção no campo. Gasolina pressiona orçamento de quem depende de carro e moto para trabalhar. Querosene de aviação pesa nas companhias aéreas justamente quando o governo abre linha de crédito de R$ 3 bilhões para capital de giro do setor. Ou seja, o mesmo choque que ajuda a receita petrolífera pode piorar inflação e custo de vida se durar semanas.",
+      "Há também efeito sobre juros. Se combustíveis e frete empurram inflação, o Banco Central ganha menos espaço para reduzir a Selic, hoje em 13,75% ao ano. Com dívida bruta em 83,6% do PIB e juros nominais de R$ 1,23 trilhão em 12 meses, o Brasil tem pouca margem para absorver novo choque sem custo. Petróleo alto, dólar pressionado e juro alto formam o trio que mais aperta crédito, consumo e investimento. Por isso, uma notícia do Mar Vermelho pode terminar na parcela do financiamento em Guarujá, São Paulo ou qualquer cidade brasileira.",
+      "Do lado positivo, Petrobras tende a gerar mais caixa com Brent elevado, e estados e municípios produtores recebem mais royalties e participações especiais. Empresas exportadoras de energia e fornecedoras da cadeia podem se beneficiar. Mas esse ganho é concentrado, enquanto o custo de combustível é difuso e atinge quase todo mundo. A avaliação correta, portanto, não é comemorar nem lamentar automaticamente: é medir duração do choque, resposta da oferta global e capacidade brasileira de transformar renda do petróleo em proteção contra inflação, sem repetir subsídios opacos que explodem depois.",
+      "A próxima leitura virá na reabertura dos mercados após o feriado. Se Washington confirmar ou descartar ataques, se navios voltarem a circular com segurança e se o Brent recuar para baixo de US$ 85, o episódio pode ficar como susto de fim de ano. Se o barril se sustentar perto ou acima de US$ 90, o Brasil entra em 2027 com pressão adicional sobre combustíveis, inflação e juros. Em energia, preço é termômetro de risco: quando ele salta 4% num dia, o recado é que o mundo está pagando mais caro pela possibilidade de faltar petróleo amanhã.",
+      "Até que haja confirmação oficial e normalização das rotas, o prudente é tratar a alta como alerta, não como sentença. Mas alerta em petróleo costuma chegar rápido ao bolso quando governos e mercados demoram a reagir."
+    ],
+    "fontes": [
+      "<a href=\"https://live.euronext.com/en/financial-news/oil-prices-over-4-after-report-us-weighing-new-iran-strikes\" target=\"_blank\" rel=\"noopener\">Reuters via Euronext</a>",
+      "<a href=\"https://www.fxstreet.com/analysis/iran-claims-seven-tankers-struck-mines-as-trump-weighs-fresh-attacks-202612311103\" target=\"_blank\" rel=\"noopener\">FXStreet</a>",
+      "<a href=\"https://accordmere.uk/article-oil-jumps-more-than-4-per-cent-on-reports-trump-weighing-new-iran-strikes-brent-88-dollars-biggest-annual-gain-since-2021-31-december-2026.html\" target=\"_blank\" rel=\"noopener\">Accordmere</a>"
+    ]
+  },
+  {
     "id": 11,
     "slug": "petrobras-avanco-africa-novas-reservas-petroleo-impacto-brasil",
     "editoria": "Economia & Bolso",
