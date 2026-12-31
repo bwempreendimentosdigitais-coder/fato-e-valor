@@ -3,36 +3,58 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Matéria | Fato & Valor</title>
-  <meta name="robots" content="max-image-preview:large">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+  <title>Matéria | Fato &amp; Valor</title>
+  <meta name="description" content="Notícias e análises práticas sobre economia, mercados e atualidades no Fato &amp; Valor.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="site-header">
-    <div class="container header-top">
+    <div class="container header-inner">
       <a href="index.html" class="brand">Fato <span>&amp;</span> Valor</a>
-      <div class="tagline">O que move o Brasil, o que mexe no seu bolso.</div>
+      <p class="tagline">O que move o Brasil, o que mexe no seu bolso.</p>
     </div>
+    <nav class="main-nav">
+      <div class="container nav-inner">
+        <a class="nav-btn" href="index.html">Todas</a>
+        <a class="nav-btn" href="index.html?editoria=Brasil%20%26%20Mundo">Brasil &amp; Mundo</a>
+        <a class="nav-btn" href="index.html?editoria=Economia%20%26%20Bolso">Economia &amp; Bolso</a>
+        <a class="nav-btn" href="index.html?editoria=Mercados">Mercados</a>
+        <a class="nav-btn" href="index.html?editoria=Em%20Alta">Em Alta</a>
+        <a class="nav-btn" href="index.html?editoria=Resumo%20do%20Dia">Resumo do Dia</a>
+      </div>
+    </nav>
   </header>
-
   <main class="container">
-    <article id="article-container" class="article-wrap"></article>
+    <article id="article-container" class="article-shell"></article>
   </main>
-
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>&copy; 2027 Fato &amp; Valor. Todos os direitos reservados.</div>
-      <div class="footer-links">
-        <a href="sobre.html">Sobre</a>
-        <a href="politica-de-privacidade.html">Política de Privacidade</a>
-        <a href="contato.html">Contato</a>
+    <div class="container footer-grid">
+      <div>
+        <div class="brand footer-brand">Fato <span>&amp;</span> Valor</div>
+        <p class="footer-desc">Portal diário independente de jornalismo econômico, atualidades e análise prática sobre o impacto das decisões no Brasil e no mundo.</p>
+        <p class="footer-meta">Editor-Chefe: Davi Costa • Guarujá, SP</p>
+      </div>
+      <div>
+        <h3>Institucional</h3>
+        <ul class="footer-links">
+          <li><a href="sobre.html">Sobre Nós &amp; Expediente</a></li>
+          <li><a href="politica-editorial.html">Política Editorial</a></li>
+          <li><a href="contato.html">Contato &amp; Redação</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Transparência &amp; Legal</h3>
+        <ul class="footer-links">
+          <li><a href="privacidade.html">Política de Privacidade (LGPD)</a></li>
+          <li><a href="termos.html">Termos de Uso</a></li>
+          <li><a href="sitemap.xml">Mapa do Site</a></li>
+        </ul>
       </div>
     </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026–2027 Fato &amp; Valor (fatoevalor.com.br). Todos os direitos reservados. Conteúdo de caráter informativo; não constitui recomendação de investimento.</p>
+    </div>
   </footer>
-
   <script src="js/app.js"></script>
 </body>
 </html>
