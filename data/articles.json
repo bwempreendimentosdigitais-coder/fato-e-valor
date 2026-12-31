@@ -1,5 +1,166 @@
 [
   {
+    "id": 3,
+    "slug": "mega-da-virada-1-bilhao-mudanca-data-prazo-apostas",
+    "editoria": "Em Alta",
+    "titulo": "Mega da Virada de R$ 1 bilhão: por que o sorteio mudou e até que horas apostar",
+    "subtitulo": "Concurso especial 3.100 da Caixa terá sorteio apenas em 1º de janeiro de 2027, mas o prazo para registrar jogos termina na noite desta quinta-feira (31).",
+    "resumo": "Prêmio estimado em mais de R$ 1 bilhão não acumula; aposta simples custa R$ 6 e pode ser feita até as 22h de hoje.",
+    "autor": "Redação Fato & Valor",
+    "data_publicacao": "2026-12-31T09:30:00-03:00",
+    "imagem": "assets/img/capa-padrao.jpg",
+    "imagem_alt": "Volante da Mega da Virada sobre mesa iluminada com caneta ao lado",
+    "destaque": true,
+    "tags": [
+      "Mega da Virada",
+      "Loterias Caixa",
+      "Prêmio",
+      "Em Alta",
+      "2027"
+    ],
+    "impacto_pratico": "Quem deixar para apostar na manhã do dia 1º só conseguirá comprar cotas de bolão pelo portal até as 9h; para jogos individuais, o limite rígido é 22h de hoje (31), com pagamento via Pix ou cartão no app Loterias Caixa.",
+    "conteudo": [
+      "O concurso especial 3.100 da Mega da Virada 2026 traz uma mudança importante no calendário tradicional: o sorteio do prêmio estimado em mais de R$ 1 bilhão não acontece na noite de 31 de dezembro, mas sim às 11h de sexta-feira, 1º de janeiro de 2027, no Espaço da Sorte, em São Paulo.",
+      "Apesar do adiamento do sorteio para o primeiro dia do ano, o prazo para registrar apostas individuais continua encerrando hoje, 31 de dezembro, às 22h (horário de Brasília). Os jogos podem ser feitos nas casas lotéricas, pelo portal Loterias Caixa, pelo aplicativo oficial ou pelo Internet Banking.",
+      "A aposta mínima, com seis dezenas, custa R$ 6,00. Para quem prefere participar de bolões oficiais da Caixa, o valor mínimo do bolão é de R$ 18,00, com cotas a partir de R$ 7,00 — e, especificamente para cotas de bolão vendidas no portal digital, a compra segue liberada até as 9h de 1º de janeiro.",
+      "Como o prêmio da Mega da Virada não acumula, 90% do valor vai para quem acertar as seis dezenas (sena), 5% para a quina e 5% para a quadra. Caso ninguém acerte os seis números, o montante principal é dividido entre os acertadores da faixa seguinte. No ano passado, seis apostas dividiram o recorde de R$ 1,09 bilhão."
+    ],
+    "fontes": [
+      "G1",
+      "CNN Brasil",
+      "Caixa Econômica Federal"
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "resumo-do-dia-31-12-2026",
+    "editoria": "Resumo do Dia",
+    "titulo": "Resumo do Dia (31/12): os 5 fatos essenciais na virada para 2027",
+    "subtitulo": "Mega da Virada bilionária, novo ministério de Lula, extremos climáticos no país, veto dos EUA a carros chineses e o balanço da Bolsa em 2026.",
+    "resumo": "Tudo o que você precisa saber em 2 minutos para fechar 2026 bem informado e começar 2027 de olho no bolso.",
+    "autor": "Redação Fato & Valor",
+    "data_publicacao": "2026-12-31T09:15:00-03:00",
+    "imagem": "assets/img/capa-padrao.jpg",
+    "imagem_alt": "Xícara de café ao lado de tablet exibindo gráficos e notícias do dia",
+    "destaque": false,
+    "tags": [
+      "Resumo do Dia",
+      "Atualidades",
+      "Economia",
+      "Mercados",
+      "31/12/2026"
+    ],
+    "impacto_pratico": "Fique atento a dois prazos imediatos hoje: as apostas da Mega da Virada encerram às 22h e a frente fria chega ao litoral paulista trazendo risco de pancadas de chuva na virada após dias de calor recorde.",
+    "conteudo": [
+      "1. Mega da Virada de R$ 1 bilhão: o sorteio foi transferido para amanhã (1º/01) às 11h, mas apostas simples (R$ 6) só podem ser registradas até as 22h de hoje.",
+      "2. Novo ministério de Lula: o presidente fechou o primeiro escalão do quarto mandato com 19 das 41 pastas sob o PT, 11 com siglas do Centrão e a troca de Marina Silva por Jorge Viana no Meio Ambiente.",
+      "3. Clima extremo na virada: São Paulo bateu 37,4°C e o Rio Grande do Sul registrou temporais com duas mortes e cancelamento da festa de Réveillon em Porto Alegre.",
+      "4. EUA vetam carros chineses até 2042: Donald Trump sancionou lei que barra veículos e tecnologias automotivas da China no mercado americano, movimento que pode acelerar a ofensiva de montadoras chinesas na América Latina.",
+      "5. Fechamento da Bolsa e energia: o Ibovespa encerrou 2026 aos 168 mil pontos sustentado por commodities, enquanto leilões bilionários no setor elétrico colocam a conta de luz no radar de reajustes em 2027."
+    ],
+    "fontes": [
+      "G1",
+      "CNN Brasil",
+      "Exame",
+      "InfoMoney",
+      "Valor Econômico"
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "lula-fecha-novo-ministerio-reforma-ministerial",
+    "editoria": "Brasil & Mundo",
+    "titulo": "Lula fecha novo ministério com saída de Marina Silva e rearranjo partidário",
+    "subtitulo": "PT fica com 19 dos 41 postos do primeiro escalão, Centrão amplia espaço para 11 pastas e Jorge Viana assume o Meio Ambiente.",
+    "resumo": "Composição do quarto mandato busca sustentar a base no Congresso em 2027 e traz oito nomes sem filiação partidária em áreas estratégicas.",
+    "autor": "Redação Fato & Valor",
+    "data_publicacao": "2026-12-31T09:00:00-03:00",
+    "imagem": "assets/img/capa-padrao.jpg",
+    "imagem_alt": "Vista externa da Esplanada dos Ministérios em Brasília sob céu parcialmente nublado",
+    "destaque": false,
+    "tags": [
+      "Política",
+      "Lula",
+      "Reforma Ministerial",
+      "Marina Silva",
+      "Brasília"
+    ],
+    "impacto_pratico": "A ampliação do espaço do Centrão e a escolha de nomes técnicos na Fazenda sinalizam a tentativa do governo de destravar votações fiscais e projetos de infraestrutura no início de 2027, fator monitorado de perto pelo dólar e pelos juros.",
+    "conteudo": [
+      "O presidente Luiz Inácio Lula da Silva concluiu o desenho do primeiro escalão para o seu quarto mandato, distribuindo 41 postos entre partidos da base aliada e nomes técnicos sem filiação partidária.",
+      "O PT concentrará 19 pastas — cerca de 46% da equipe —, enquanto siglas do Centrão (MDB, PSD, PP, União Brasil e Republicanos) somarão 11 ministérios. Oito integrantes não têm filiação partidária, incluindo áreas estratégicas como Fazenda, Defesa, Cultura e Relações Exteriores.",
+      "Entre as mudanças de maior repercussão está a saída de Marina Silva do Ministério do Meio Ambiente, que passa a ser comandado por Jorge Viana após divergências públicas sobre temas como a exploração de petróleo na Foz do Amazonas. A presença feminina no primeiro escalão ficou em 10 dos 41 cargos.",
+      "Mesmo com os nomes anunciados, o Planalto ainda negocia cargos de segundo escalão para acomodar aliados que ficaram de fora da Esplanada, como o Podemos, antes da retomada dos trabalhos legislativos em fevereiro."
+    ],
+    "fontes": [
+      "CNN Brasil",
+      "G1"
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "virada-clima-extremo-temporais-sul-calor-sp",
+    "editoria": "Brasil & Mundo",
+    "titulo": "Virada de extremos: temporais no Sul e calor recorde de 37,4°C em SP",
+    "subtitulo": "Ciclone extratropical causa duas mortes no RS e cancela Réveillon em Porto Alegre, enquanto onda de calor castiga o Sudeste até janeiro.",
+    "resumo": "País enfrenta contraste climático severo na passagem de ano; frente fria deve aliviar gradualmente as máximas em parte do Sudeste.",
+    "autor": "Redação Fato & Valor",
+    "data_publicacao": "2026-12-31T08:45:00-03:00",
+    "imagem": "assets/img/capa-padrao.jpg",
+    "imagem_alt": "Céu carregado com nuvens de tempestade contrastando com sol forte em área urbana",
+    "destaque": false,
+    "tags": [
+      "Clima",
+      "Onda de Calor",
+      "Temporais",
+      "São Paulo",
+      "Rio Grande do Sul"
+    ],
+    "impacto_pratico": "Quem viaja ou passa o Réveillon no Sul e no litoral paulista deve redobrar a atenção a alertas da Defesa Civil e possíveis quedas de energia; no Sudeste, o calor prolongado até 7 de janeiro pressiona o consumo de ar-condicionado e a conta de luz.",
+    "conteudo": [
+      "O Brasil encerra 2026 dividido entre dois extremos climáticos severos. No Sudeste, uma massa de ar quente levou a cidade de São Paulo a registrar 37,4°C nesta quarta-feira (30), batendo recorde de calor para o mês de dezembro, com sensação térmica próxima dos 50°C no litoral paulista.",
+      "No Sul, o cenário foi oposto e igualmente crítico: a formação de um ciclone extratropical provocou temporais intensos, acumulados elevados de chuva e rajadas de vento acima de 90 km/h no Rio Grande do Sul. As tempestades deixaram duas mortes no estado e levaram ao cancelamento da festa de Réveillon em Porto Alegre.",
+      "De acordo com as previsões meteorológicas, uma frente fria avança pelo litoral de São Paulo nesta quinta-feira (31), aumentando o risco de pancadas de chuva na virada, mas ajudando a reduzir gradualmente o calor extremo nos primeiros dias de janeiro.",
+      "Ainda assim, o alerta de onda de calor foi estendido e deve persistir até 7 de janeiro de 2027 em áreas de nove estados e do Distrito Federal, exigindo cuidados extras com hidratação e uso racional de energia elétrica."
+    ],
+    "fontes": [
+      "G1",
+      "CNN Brasil"
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "eua-proibem-carros-chineses-2042-impacto-brasil",
+    "editoria": "Mercados",
+    "titulo": "EUA proíbem carros chineses até 2042: o que muda para o mercado brasileiro",
+    "subtitulo": "Lei sancionada por Donald Trump barra importação, fabricação e venda de veículos e tecnologias automotivas da China nos Estados Unidos.",
+    "resumo": "Fechamento do mercado americano por pelo menos 16 anos tende a redirecionar investimentos e oferta de montadoras chinesas para o Brasil.",
+    "autor": "Redação Fato & Valor",
+    "data_publicacao": "2026-12-31T08:30:00-03:00",
+    "imagem": "assets/img/capa-padrao.jpg",
+    "imagem_alt": "Carros elétricos modernos estacionados em pátio industrial de montadora",
+    "destaque": false,
+    "tags": [
+      "Carros Chineses",
+      "Estados Unidos",
+      "Donald Trump",
+      "Setor Automotivo",
+      "Mercados"
+    ],
+    "impacto_pratico": "Para o consumidor brasileiro, o bloqueio nos EUA pode aumentar ainda mais a disputa de preços entre montadoras chinesas e tradicionais no Brasil em 2027 — mas também eleva a pressão da indústria local por novas barreiras tarifárias.",
+    "conteudo": [
+      "O presidente dos Estados Unidos, Donald Trump, sancionou a Lei de Segurança de Veículos Conectados de 2026, que proíbe a importação, a fabricação e a venda de automóveis chineses — e de tecnologias veiculares associadas à China — no mercado americano pelo menos até 2042.",
+      "Aprovada com apoio de republicanos e democratas sob justificativa de segurança nacional e proteção aos empregos locais, a norma também veta caminhões pesados e ônibus chineses até 2032 e permite ao Departamento de Comércio prorrogar a restrição por tempo indeterminado.",
+      "A decisão provocou reação imediata de Pequim nesta quinta-feira (31) e fecha, na prática, o mercado automotivo mais lucrativo do mundo para fabricantes chinesas por quase duas décadas.",
+      "Para o Brasil e a América Latina, analistas do setor observam um efeito direto: sem acesso aos Estados Unidos, montadoras chinesas de elétricos e híbridos tendem a acelerar a produção local e a agressividade comercial em mercados emergentes, intensificando a competição com marcas tradicionais instaladas no país."
+    ],
+    "fontes": [
+      "CNN Brasil",
+      "Exame",
+      "Reuters"
+    ]
+  },
+  {
     "id": 1,
     "slug": "ibovespa-fecha-2026-168-mil-pontos-destaques-bolsa",
     "editoria": "Mercados",
@@ -10,7 +171,7 @@
     "data_publicacao": "2026-12-31T08:00:00-03:00",
     "imagem": "assets/img/capa-padrao.jpg",
     "imagem_alt": "Painel financeiro exibindo gráficos de ações em escritório moderno",
-    "destaque": true,
+    "destaque": false,
     "tags": [
       "Ibovespa",
       "B3",
