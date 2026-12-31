@@ -65,7 +65,7 @@ for (const art of articles) {
   const meio = Math.ceil(paragrafos.length / 2);
   const conteudoHtml = paragrafos.map((p, i) => `<p>${escapeHtml(p)}</p>` + (i === meio - 1 ? '\n        ' + cardMeio : '')).join('\n        ');
 
-  const tickerItems = articles.slice(0,8).map(a=>`<a href="../artigos/${a.slug}.html">${escapeHtml(a.titulo)}</a><span>•</span>`).join('');
+  const tickerItems = `<span>Ibovespa 168.104 pts (-0,07% 30/12) • Dólar R$ 5,73 • Brent US$ 87,03 • Ouro US$ 3.570 • PETR4 R$ 41,80 • VALE3 R$ 54,06 • Selic 13,75% • Fechamento 30/12/2026</span><span>•</span>`;
   const ticker = `<span class="ticker"><span class="ticker-label">AGORA</span><span class="ticker-track">${tickerItems}${tickerItems}</span></span>`;
   const html = `<!DOCTYPE html>
 <html lang="pt-BR">
@@ -84,7 +84,7 @@ for (const art of articles) {
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=7">
+  <link rel="stylesheet" href="../css/style.css?v=8">
   <script type="application/ld+json">${JSON.stringify(schema)}</script>
 </head>
 <body>
