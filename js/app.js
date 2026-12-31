@@ -102,7 +102,7 @@ function renderArtigo(artigos) {
     "description": artigo.subtitulo,
     "image": imagemAbsoluta ? [imagemAbsoluta] : [],
     "datePublished": artigo.data_publicacao,
-    "author": { "@type": "Person", "name": artigo.autor || "Davi Costa" },
+    "author": { "@type": "Person", "name": artigo.autor || "D. P. Costa" },
     "publisher": { "@type": "Organization", "name": "Fato & Valor", "url": "https://fatoevalor.com.br" }
   };
   const ld = document.createElement('script');
@@ -127,7 +127,7 @@ function renderArtigo(artigos) {
       <h2>O que muda na prática</h2>
       <p>${artigo.impacto_pratico}</p>
     </div>
-    <div class="meta">Fontes consultadas: ${artigo.fontes.join(', ')}</div>
+    <div class="meta">Fontes consultadas: ${(artigo.fontes || []).join(', ')}</div>
   `;
 }
 
