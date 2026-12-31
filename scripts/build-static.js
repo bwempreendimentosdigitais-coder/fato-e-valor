@@ -84,7 +84,7 @@ for (const art of articles) {
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css?v=8">
+  <link rel="stylesheet" href="../css/style.css?v=9">
   <script type="application/ld+json">${JSON.stringify(schema)}</script>
 </head>
 <body>
@@ -161,7 +161,7 @@ for (const art of articles) {
       <p>&copy; 2026–2027 Fato &amp; Valor (fatoevalor.com.br). Todos os direitos reservados. Conteúdo de caráter informativo; não constitui recomendação de investimento.</p>
     </div>
   </footer>
-</body>
+<script src="../js/cookies.js?v=9"></script></body>
 </html>`;
 
   fs.writeFileSync(path.join(outDir, `${slug}.html`), html, 'utf8');
