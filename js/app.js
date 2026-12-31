@@ -123,6 +123,7 @@ function renderArtigo(artigos) {
     <div class="article-content">
       ${artigo.conteudo.map(p=>p.startsWith('COMO ISSO AFETA O BRASIL:')?`<div class="brasil-card"><h2>Como isso afeta o Brasil</h2><p>${p.replace('COMO ISSO AFETA O BRASIL:','').trim()}</p></div>`:`<p>${p}</p>`).join('')}
     </div>
+    ${artigo.card_bolso?`<div class="bolso-card"><h2>Como isso afeta o seu bolso</h2><p>${artigo.card_bolso}</p></div>`:``}
     <div class="impact-box">
       <h2>O que muda na prática</h2>
       <p>${artigo.impacto_pratico}</p>
