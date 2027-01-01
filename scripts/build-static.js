@@ -120,7 +120,7 @@ for (const art of articles) {
       <div class="meta" style="margin-bottom:20px;">Por ${escapeHtml(art.autor)} • ${formatDate(art.data_publicacao)}</div>
       <figure style="margin:0 0 24px 0;">
         <img src="../${escapeHtml(art.imagem)}" alt="${escapeHtml(art.imagem_alt)}" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;display:block;">
-        <figcaption class="meta" style="margin-top:8px;">${escapeHtml(art.imagem_alt)}</figcaption>
+        <figcaption class="meta" style="margin-top:8px;">${escapeHtml(art.imagem_legenda || art.imagem_alt)}</figcaption>
       </figure>
       <div class="article-content">
         ${conteudoHtml}
