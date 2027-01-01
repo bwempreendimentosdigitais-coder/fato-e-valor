@@ -1,5 +1,133 @@
 [
   {
+    "id": 15,
+    "slug": "salario-minimo-1743-2027-inss-bpc-mei",
+    "editoria": "Economia & Bolso",
+    "titulo": "Salário mínimo sobe para R$ 1.743 em 2027 e puxa INSS, BPC e MEI",
+    "subtitulo": "Novo piso vale desde 1º de janeiro, com aumento de R$ 122 sobre 2026; o primeiro salário com o valor cheio cai em fevereiro.",
+    "resumo": "Mínimo de R$ 1.743 reajusta benefícios do INSS e o BPC e eleva a contribuição mensal do MEI para R$ 87,15.",
+    "autor": "D. P. Costa",
+    "data_publicacao": "2027-01-01T12:55:00-03:00",
+    "imagem": "assets/img/salario-minimo-1743-trabalhadora.webp",
+    "imagem_alt": "Trabalhadora de uniforme azul-marinho, de corpo inteiro, conferindo celular e papel na calçada em frente à entrada de uma fábrica",
+    "imagem_legenda": "Trabalhadora confere o pagamento na saída do turno: o novo piso de R$ 1.743 vale para o trabalho de janeiro e aparece no salário de fevereiro.",
+    "destaque": false,
+    "tags": [
+      "Salário mínimo",
+      "INSS",
+      "BPC",
+      "MEI",
+      "Bolso",
+      "2027"
+    ],
+    "impacto_pratico": "Confira o contracheque de janeiro, pago em fevereiro: quem ganha o piso deve ver R$ 1.743 brutos. Aposentado ou beneficiário do BPC no piso confere o extrato do Meu INSS da competência de janeiro. MEI: a guia de janeiro, que vence em fevereiro, já vem com a contribuição nova de R$ 87,15, sem contar os tributos do DAS conforme a atividade.",
+    "card_bolso": "Se você ganha um salário mínimo, são R$ 122 a mais por mês no bruto, a partir do trabalho de janeiro. Quem recebe aposentadoria ou BPC no piso também passa a R$ 1.743. Do outro lado, o MEI paga um pouco mais de INSS: a contribuição sobe de R$ 81,05 para R$ 87,15 por mês. Guarde o contracheque de fevereiro e confira se o valor novo entrou.",
+    "conteudo": [
+      "O salário mínimo nacional passou a R$ 1.743 neste 1º de janeiro de 2027. O valor foi fixado pelo Decreto nº 13.219, de 23 de dezembro de 2026, publicado em edição extra do Diário Oficial da União, e representa um aumento de R$ 122 sobre os R$ 1.621 que valeram em 2026, reajuste de cerca de 7,5%. É a primeira mudança do ano que chega direto ao bolso de quem trabalha, de quem se aposentou pelo piso e de quem depende de benefício social.",
+      "O decreto fixa também o valor diário, de R$ 58,10, e o valor por hora, de R$ 8,30, calculado com o divisor de 210 horas. Esse divisor acompanha a etapa atual da redução da jornada semanal: a partir de 16 de dezembro de 2027, quando a jornada máxima cair mais um degrau, o próprio decreto já prevê a hora a R$ 8,72, com divisor de 200 horas. O valor mensal, porém, não muda ao longo de 2027: continua R$ 1.743 do começo ao fim do ano.",
+      "A composição do reajuste segue a regra de valorização: inflação medida pelo INPC, de 4,89% nos 12 meses até novembro, mais o crescimento real, limitado pelo teto previsto na regra fiscal. Na prática, isso significa ganho acima da inflação, mas menor do que seria sem o limite. Para quem vive do piso, a conta que importa é outra: quanto os R$ 122 compram depois de mercado, aluguel, transporte e remédio, despesas que também sobem ao longo do ano.",
+      "Um ponto que gera confusão todo ano é a data em que o dinheiro aparece. O piso novo vale para o trabalho realizado em janeiro, mas o salário de janeiro é pago até o quinto dia útil de fevereiro. Quem recebe no fim do mês trabalhado pode ver o valor já no pagamento de janeiro, conforme o calendário da empresa. O que não pode acontecer é o mês de janeiro ser pago pelo piso antigo: nenhum empregado de jornada integral pode receber menos de R$ 1.743 pelo mês trabalhado.",
+      "O efeito mais amplo do reajuste está nos benefícios vinculados ao mínimo. Aposentadorias e pensões do INSS pagas no piso sobem para R$ 1.743, assim como o Benefício de Prestação Continuada, o BPC, pago a idosos e pessoas com deficiência de baixa renda. O limite de renda familiar por pessoa para ter direito ao BPC também sobe, de R$ 405,25 para R$ 435,75, o que pode incluir famílias que estavam logo acima do corte anterior.",
+      "Também são reajustados valores ligados ao piso, como o seguro-desemprego e o abono salarial, dentro das regras próprias de cada um. Para o aposentado que recebe acima do mínimo, o reajuste não é o do salário mínimo: segue o índice de inflação dos benefícios, oficializado em portaria própria, com o novo teto do INSS. Misturar os dois reajustes é o erro mais comum nas conversas de janeiro, e é ele que gera a sensação de que o benefício subiu menos do que o anunciado.",
+      "Do lado de quem contribui, o MEI sente o reajuste na guia mensal. A contribuição previdenciária do microempreendedor individual, que é de 5% do salário mínimo, sobe de R$ 81,05 para R$ 87,15 por mês. A guia que vence em 20 de janeiro ainda é a de dezembro de 2026, pelo valor antigo; a primeira com o valor novo é a de janeiro, com vencimento em fevereiro, somada aos tributos do DAS conforme a atividade exercida.",
+      "Para as empresas, o piso novo entra na folha de janeiro e puxa junto encargos calculados sobre o salário, além de servir de referência para pisos de categorias e contratos. Pequenos negócios que pagam o mínimo a funcionários precisam refazer a conta do custo mensal já neste mês, e não quando o pagamento sair em fevereiro. Quem presta serviço como autônomo e usa o mínimo como referência de preço também costuma reajustar a tabela no começo do ano.",
+      "O reajuste tem ainda um efeito sobre as contas públicas. Cada real a mais no mínimo eleva despesas federais com benefícios previdenciários e assistenciais, porque milhões de pagamentos estão atrelados ao piso. É por isso que o debate sobre a regra de valorização mistura duas perguntas diferentes: quanto o trabalhador ganha de verdade e quanto o Tesouro consegue sustentar sem apertar outras áreas do Orçamento de 2027.",
+      "Vale separar, ainda, o que é salário de quem trabalha com carteira assinada do que é benefício de quem já não trabalha. No primeiro caso, o piso entra na folha da empresa e pode vir acompanhado de descontos previstos em lei, como a contribuição ao INSS e o vale-transporte dentro do limite legal, de modo que o valor líquido é menor que os R$ 1.743 brutos. No segundo caso, o benefício pago no piso chega ao beneficiário sem desconto de contribuição, porque aposentadoria e BPC não sofrem esse abatimento. Comparar o líquido de um com o bruto do outro gera a impressão errada de que um dos dois foi reajustado menos.",
+      "Outro efeito prático aparece nos contratos e nas pensões calculados em salários mínimos. Acordos de pensão alimentícia fixados em frações do piso, aluguéis e mensalidades que usam o mínimo como referência e contribuições de autônomos calculadas sobre ele mudam automaticamente com o novo valor. Quem paga ou recebe por essa referência deve refazer a conta já em janeiro e, se houver decisão judicial ou contrato escrito, guardar o comprovante do novo cálculo. Pequenas diferenças mensais, somadas ao longo de doze meses, viram um valor relevante no orçamento da família.",
+      "Para a família, o cuidado prático é simples e vale mais do que qualquer previsão. Confira o contracheque ou o extrato do benefício da competência de janeiro, compare com o valor de dezembro e desconfie de qualquer mensagem pedindo CPF ou senha para liberar o reajuste: benefício não se libera por link. O aumento é automático para quem tem direito, e a conferência se faz no aplicativo oficial ou no documento de pagamento."
+    ],
+    "fontes": [
+      "<a href=\"https://oportavoz.com.br/noticia/salario-minimo-sobe-para-r-1-743-e-outras-mudancas-valem-em-2027-d521a257\" target=\"_blank\" rel=\"noopener\">O Porta-Voz</a>",
+      "<a href=\"https://arquipeljus.com.br/noticias/o-que-entra-em-vigor-1-janeiro-2027-brasil\" target=\"_blank\" rel=\"noopener\">ArquipelJus</a>",
+      "<a href=\"https://portaldarendaextra.com/salario-minimo-2027-1743-o-que-muda/\" target=\"_blank\" rel=\"noopener\">Portal da Renda Extra</a>"
+    ]
+  },
+  {
+    "id": 16,
+    "slug": "mei-110-mil-2027-licenca-paternidade-10-dias",
+    "editoria": "Economia & Bolso",
+    "titulo": "MEI pode faturar até R$ 110 mil em 2027 e licença-paternidade dobra para 10 dias",
+    "subtitulo": "Novo teto do microempreendedor e afastamento maior para pais valem desde 1º de janeiro; MEI também pode ter até dois empregados.",
+    "resumo": "Limite do MEI sobe de R$ 81 mil para R$ 110 mil por ano e a licença-paternidade passa de cinco para dez dias em 2027.",
+    "autor": "D. P. Costa",
+    "data_publicacao": "2027-01-01T12:57:00-03:00",
+    "imagem": "assets/img/mei-lojinha-bairro.webp",
+    "imagem_alt": "Dono de lojinha de bairro, de corpo inteiro e avental, recebendo pagamento por maquininha de uma cliente em frente a prateleiras cheias de produtos",
+    "imagem_legenda": "Pequeno comércio de bairro atendendo a freguesia: com teto maior de faturamento, o MEI ganha fôlego para crescer sem sair do regime simplificado.",
+    "destaque": false,
+    "tags": [
+      "MEI",
+      "Licença-paternidade",
+      "Pequeno negócio",
+      "Trabalho",
+      "2027"
+    ],
+    "impacto_pratico": "MEI que estava perto dos R$ 81 mil pode planejar 2027 com o teto de R$ 110 mil, média de R$ 9.166,67 por mês, e avaliar o segundo empregado com custo completo na ponta do lápis. Pai com filho nascendo, adotado ou sob guarda em 2027: avise a empresa com antecedência e guarde a certidão ou a decisão judicial para garantir os dez dias sem desconto.",
+    "card_bolso": "Se você é MEI, o teto anual sobe de R$ 81 mil para R$ 110 mil: são R$ 29 mil a mais de faturamento permitido no ano, cerca de R$ 9.167 por mês em média. Também dá para ter até dois empregados registrados. E quem virar pai em 2027 terá dez dias de licença, o dobro de antes, sem perder salário. Antes de contratar ou de contar com o teto novo, confira a regra vigente no Portal do Simples Nacional.",
+    "conteudo": [
+      "Duas mudanças que valem desde este 1º de janeiro de 2027 mexem com quem trabalha por conta própria e com quem está formando família. O limite de faturamento do Microempreendedor Individual, o MEI, subiu de R$ 81 mil para R$ 110 mil por ano. No mesmo dia, a licença-paternidade dobrou, de cinco para dez dias. São regras diferentes, mas com o mesmo endereço: a vida de quem depende do próprio trabalho para fechar o mês.",
+      "O novo teto do MEI está na Lei Complementar nº 238, de 21 de outubro de 2026. Em média mensal, R$ 110 mil por ano equivalem a cerca de R$ 9.166,67 por mês, contra os R$ 6.750 mensais do teto anterior. A lei prevê ainda um degrau seguinte, de R$ 140 mil a partir de 2028. Para o pequeno negócio que recusava serviço no fim do ano para não estourar o limite, a folga nova muda o planejamento de 2027 inteiro.",
+      "A mesma lei amplia de um para até dois o número de empregados que o MEI pode contratar com registro. Isso atende uma queixa antiga de lojinhas, oficinas e prestadores de serviço que precisavam de ajuda, mas não tinham porte para virar microempresa. Contratar o segundo funcionário, porém, não é só pagar o salário: entram encargos, férias, décimo terceiro e o custo de demitir se o movimento cair. A conta precisa ser feita com o ano inteiro na mesa, não só com o mês bom.",
+      "Um cuidado de calendário evita susto na guia. A contribuição mensal do MEI também subiu com o salário mínimo, de R$ 81,05 para R$ 87,15, mas a guia que vence em 20 de janeiro ainda é a de dezembro de 2026, pelo valor antigo. A primeira guia com o valor novo é a de janeiro, com vencimento em fevereiro, somada aos tributos do DAS conforme a atividade. Quem paga no automático deve conferir se o débito acompanhou a mudança.",
+      "Há ainda uma condição escrita na própria lei que merece atenção: a ampliação do teto está ligada à previsão da renúncia de receita nas leis orçamentárias. Na prática, o conselho de contadores para os primeiros dias de janeiro é confirmar o teto vigente no Portal do Simples Nacional antes de fechar contratos contando com os R$ 110 mil. É uma conferência de minutos que evita desenquadramento e imposto cobrado depois, com juros.",
+      "Para quem estava desenquadrado ou pensando em sair do MEI por causa do teto antigo, o ano novo pede uma revisão da conta. Voltar ao regime simplificado ou permanecer nele depende de faturamento real, atividade permitida e custo de empregado. O teto maior não torna o MEI automaticamente a melhor opção para todo mundo: quem fatura perto do limite e tem folha de pagamento crescente pode economizar mais em outro regime do Simples Nacional. Simulação com contador continua valendo mais do que regra de bolso.",
+      "A segunda mudança é a licença-paternidade. A Lei nº 15.371, de 31 de março de 2026, regulamentada por decreto, amplia o afastamento de cinco para dez dias a partir de 2027, nos casos de nascimento de filho, adoção ou guarda judicial para fins de adoção, sem prejuízo do emprego e do salário. A ampliação é gradual: serão 15 dias a partir de 2028 e 20 dias a partir de 2029, esta última etapa condicionada ao cumprimento da meta fiscal prevista na própria lei.",
+      "Para o pai empregado, dez dias mudam a logística da casa nas duas primeiras semanas: registro da criança, consultas, noites sem dormir e o apoio a quem acabou de dar à luz ou receber um filho adotivo. Para a empresa, muda a escala: afastamento maior pede planejamento de cobertura, principalmente em equipes pequenas. Avisar com antecedência, quando a data é previsível, ajuda os dois lados e evita desconto indevido por falta de documento.",
+      "Nas empresas do Programa Empresa Cidadã, que já prorrogavam a licença, o total em 2027 fica ainda maior com a soma da prorrogação. O trabalhador deve confirmar no departamento pessoal qual é o total aplicável ao seu caso, porque a regra geral de dez dias e a prorrogação do programa são coisas diferentes. Guardar certidão de nascimento ou decisão de guarda é o que garante o direito sem discussão depois.",
+      "O teto novo também pede organização de quem vende por aplicativo, maquininha e Pix ao mesmo tempo. O limite de R$ 110 mil é sobre a receita bruta do ano, somando todas as formas de recebimento da atividade, e não sobre o lucro que sobra depois das despesas. Misturar conta pessoal com conta do negócio é o caminho mais rápido para perder o controle desse total e descobrir o estouro só no fim do ano. Separar as contas, guardar notas e acompanhar o acumulado mês a mês continua sendo a proteção mais barata que o MEI pode ter.",
+      "Na licença-paternidade, o ponto de atenção é o documento e o prazo de aviso. Nascimento, adoção e guarda judicial têm comprovações próprias, e a empresa pode pedir a certidão ou a decisão para registrar o afastamento corretamente. Quem sabe a data provável do parto ou da chegada da criança ganha ao combinar antes como fica a cobertura das tarefas, porque dez dias de ausência sem planejamento viram problema para a equipe e constrangimento para o pai. Direito garantido em lei funciona melhor quando é tratado com antecedência, e não como surpresa no primeiro dia útil depois do nascimento.",
+      "Juntas, as duas mudanças desenham o começo de 2027 para quem vive do próprio negócio e para quem trabalha com carteira assinada. O MEI ganha espaço para faturar e contratar; o pai ganha tempo em casa sem perder renda. Nenhuma das duas dispensa o básico: conferir a regra oficial, fazer a conta completa e guardar os documentos. É isso que transforma lei nova em dinheiro e tempo de verdade, e não em dor de cabeça no meio do ano."
+    ],
+    "fontes": [
+      "<a href=\"https://ogazeta.com.br/destaque/2027-comeca-amanha-licenca-paternidade-de-10-dias-mei-com-teto-de-r-110-mil-e-conta-de-luz-sem-taxa-extra/\" target=\"_blank\" rel=\"noopener\">O Gazeta</a>",
+      "<a href=\"https://economiadicas.com.br/o-que-muda-em-janeiro-de-2027/\" target=\"_blank\" rel=\"noopener\">Economia Dicas</a>",
+      "<a href=\"https://seucreditodigital.com.br/empreendedorismo/mudancas-2027-impostos-aposentadoria-mei/\" target=\"_blank\" rel=\"noopener\">Seu Crédito Digital</a>"
+    ]
+  },
+  {
+    "id": 17,
+    "slug": "lci-lca-ir-5-por-cento-2027-novas-emissoes",
+    "editoria": "Mercados",
+    "titulo": "LCI e LCA passam a pagar Imposto de Renda de 5% nas novas aplicações de 2027",
+    "subtitulo": "Alíquota vale só sobre o rendimento de títulos emitidos e integralizados a partir de 1º de janeiro; aplicações antigas seguem isentas até o vencimento.",
+    "resumo": "Lei 15.588/2026 encerra a isenção para novas LCI, LCA, CRI, CRA e LIG, com IR fixo de 5% retido na fonte sobre o ganho.",
+    "autor": "D. P. Costa",
+    "data_publicacao": "2027-01-01T12:59:00-03:00",
+    "imagem": "assets/img/casal-extrato-investimento.webp",
+    "imagem_alt": "Casal mais velho sentado à mesa de casa conferindo papéis e calculadora, com cozinha e janela ao fundo",
+    "imagem_legenda": "Família confere as contas em casa: quem tem LCI ou LCA antiga mantém a isenção, e só a aplicação nova de 2027 paga o imposto de 5% sobre o rendimento.",
+    "destaque": false,
+    "tags": [
+      "LCI",
+      "LCA",
+      "Imposto de Renda",
+      "Investimentos",
+      "Renda fixa",
+      "2027"
+    ],
+    "impacto_pratico": "Antes de aplicar ou reaplicar em 2027, compare o rendimento líquido já descontado o IR de 5%, o prazo e a liquidez com CDB e Tesouro. Quem tem título antigo isento não precisa fazer nada: a isenção segue até o vencimento. Ao vencer e reaplicar, a nova aplicação já entra na regra dos 5%.",
+    "card_bolso": "Se você aplicar em LCI ou LCA nova em 2027, de cada R$ 100 de rendimento, R$ 5 ficam com o Imposto de Renda. O imposto é só sobre o ganho, nunca sobre o dinheiro aplicado. Quem já tinha LCI ou LCA até 31 de dezembro de 2026 continua sem pagar nada até o vencimento. Na hora de comparar com CDB, olhe o valor líquido final, não só a taxa anunciada.",
+    "conteudo": [
+      "Quem investir em novas Letras de Crédito Imobiliário, as LCI, e Letras de Crédito do Agronegócio, as LCA, a partir deste 1º de janeiro de 2027 passará a pagar Imposto de Renda de 5% sobre os rendimentos. A mudança está na Lei nº 15.588, de 15 de dezembro de 2026, publicada no Diário Oficial da União em 16 de dezembro, e encerra a isenção que por anos fez desses títulos os queridinhos da renda fixa das pessoas físicas.",
+      "A alíquota também alcança Certificados de Recebíveis Imobiliários, os CRI, Certificados de Recebíveis do Agronegócio, os CRA, e Letras Imobiliárias Garantidas, as LIG. São cinco modalidades que financiam, direta ou indiretamente, o setor imobiliário e o agronegócio. A cobrança é feita na fonte, pelo banco ou pela corretora, e incide exclusivamente sobre o ganho obtido, nunca sobre o capital aplicado.",
+      "O imposto é fixo: 5% sobre o rendimento, independentemente do prazo da aplicação. Isso difere da tabela regressiva do CDB e dos títulos públicos, em que a alíquota cai conforme o tempo. Na prática, a conta é simples de visualizar: numa aplicação nova que renda R$ 10 mil, o imposto será de R$ 500 e o investidor receberá R$ 9,5 mil de rendimento líquido, além da devolução do principal. O desconto aparece no resgate ou no pagamento dos rendimentos, sem o investidor precisar recolher por conta própria.",
+      "A regra de transição é o ponto que mais gera dúvida e também o mais importante. Títulos emitidos e integralizados, isto é, efetivamente pagos pelo investidor, até 31 de dezembro de 2026 continuam isentos até o vencimento, mesmo que o vencimento aconteça em 2027 ou depois. As duas condições precisam ter sido cumpridas até o fim de 2026: emissão e integralização. Papel emitido em dezembro, mas pago só em janeiro, já entra na regra nova.",
+      "A proteção acompanha o título, e não apenas o primeiro dono. Papéis antigos que cumpriram as duas condições mantêm a isenção mesmo se forem negociados depois no mercado secundário, quando trocam de mãos. Já o vencimento de um título antigo seguido de reaplicação em outra LCI ou LCA em 2027 é uma aplicação nova, e portanto paga os 5%. Quem tem várias aplicações pode conviver com as duas regras ao mesmo tempo, e a data de cada uma é o que decide.",
+      "Isso muda a comparação na hora de investir, mas não aposenta a LCI e a LCA. Mesmo com imposto de 5%, a alíquota continua menor do que a do CDB na maioria dos prazos, e os bancos podem oferecer taxas maiores nas novas emissões para compensar parte do impacto e manter o interesse do investidor. O que não dá mais é comparar a taxa bruta da LCI com a taxa bruta do CDB como se fossem a mesma coisa: a comparação honesta é entre rendimentos líquidos, no mesmo prazo e com liquidez parecida.",
+      "Também entram na conta prazo mínimo, possibilidade de resgate antecipado e qualidade do emissor. LCI e LCA costumam ter carência e vencimento definido, enquanto parte dos CDBs permite sacar a qualquer momento. Para reserva de emergência, liquidez vale mais do que alguns décimos de rendimento. Para dinheiro com data certa de uso, o título com vencimento casado pode render melhor, desde que o investidor não precise do valor antes.",
+      "A lei tem ainda outros efeitos que o investidor comum sente de forma indireta. Ela prevê retenção definitiva de 5% sobre rendimentos que fundos imobiliários e Fiagros receberem ao aplicar nesses mesmos títulos, e aumenta a Contribuição Social sobre o Lucro Líquido de determinadas instituições financeiras a partir de abril de 2027. São peças de um pacote de ajuste fiscal: o governo amplia a arrecadação sobre aplicações antes isentas sem mexer, neste momento, na poupança nem nas debêntures incentivadas, que seguem sem Imposto de Renda para a pessoa física.",
+      "Para quem já tem LCI ou LCA antiga, a orientação é não fazer nada por impulso. Vender ou resgatar antes do vencimento para tentar escapar de um imposto que não incide sobre o seu título só gera custo e perda de rendimento. O informe de rendimentos enviado pela instituição no começo do ano mostra valor aplicado, ganho e eventual imposto descontado, e é esse documento que deve ser guardado para a declaração anual.",
+      "Um exemplo ajuda a enxergar o tamanho real do imposto sem exagero para nenhum dos lados. Imagine uma LCI nova que renda, no período, o equivalente a R$ 1.000 sobre o valor aplicado. O Imposto de Renda será de R$ 50, e o rendimento líquido, de R$ 950. Se um CDB de prazo e liquidez parecidos render R$ 1.050 brutos, mas pagar alíquota maior sobre o ganho, o líquido final pode ficar abaixo ou acima desse valor conforme o prazo. É por isso que a taxa anunciada, sozinha, não decide: decide o líquido que cai na conta, comparado em condições equivalentes.",
+      "Também vale lembrar que imposto menor não compensa risco maior sem que o investidor perceba. CRI e CRA, por exemplo, não têm a mesma proteção do Fundo Garantidor de Créditos que cobre LCI e LCA dentro dos limites vigentes, e costumam exigir valores mínimos maiores e prazos mais longos. Antes de trocar um título conhecido por outro só por causa da alíquota, confira emissor, garantia, vencimento e possibilidade de venda antecipada. Rendimento bom é o que chega ao fim do prazo sem susto no meio do caminho.",
+      "Em resumo, 2027 começa com duas LCI diferentes convivendo na mesma carteira: a antiga, isenta até vencer, e a nova, com 5% sobre o rendimento. Saber em qual delas o seu dinheiro está, e comparar sempre o líquido final antes de aplicar ou reaplicar, é o que separa o investidor bem informado daquele que descobre o imposto só no extrato. Informação, aqui, vale literalmente dinheiro."
+    ],
+    "fontes": [
+      "<a href=\"http://borainvestir.b3.com.br/tipos-de-investimentos/renda-fixa/lci-lca-e-lc/lci-e-lca-passam-a-pagar-ir-de-5-em-2027-veja-o-que-muda/\" target=\"_blank\" rel=\"noopener\">Bora Investir B3</a>",
+      "<a href=\"https://www.serasa.com.br/blog/nova-regra-de-investimentos-o-que-muda-com-ir-de-5-por-cento/\" target=\"_blank\" rel=\"noopener\">Serasa</a>",
+      "<a href=\"https://oespecialista.safra.com.br/lci-lca-com-ir-em-2027/\" target=\"_blank\" rel=\"noopener\">O Especialista Safra</a>"
+    ]
+  },
+  {
     "id": 12,
     "slug": "divida-bruta-836-pib-juros-123-trilhao-2027",
     "editoria": "Economia & Bolso",
