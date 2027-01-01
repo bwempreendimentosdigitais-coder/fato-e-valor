@@ -31,16 +31,16 @@ function formatDate(iso) {
 
 const sitemapUrls = [
   `${DOMAIN}/`,
-  `${DOMAIN}/sobre.html`,
-  `${DOMAIN}/politica-editorial.html`,
-  `${DOMAIN}/privacidade.html`,
-  `${DOMAIN}/termos.html`,
-  `${DOMAIN}/contato.html`
+  `${DOMAIN}/sobre`,
+  `${DOMAIN}/politica-editorial`,
+  `${DOMAIN}/privacidade`,
+  `${DOMAIN}/termos`,
+  `${DOMAIN}/contato`
 ];
 
 for (const art of articles) {
   const slug = art.slug;
-  const pageUrl = `${DOMAIN}/artigos/${slug}.html`;
+  const pageUrl = `${DOMAIN}/artigos/${slug}`;
   const imgUrl = `${DOMAIN}/${art.imagem.replace(/^\//, '')}`;
   sitemapUrls.push(pageUrl);
 
