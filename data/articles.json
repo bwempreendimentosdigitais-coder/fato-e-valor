@@ -1,5 +1,44 @@
 [
   {
+    "id": 18,
+    "slug": "resumo-do-dia-01-01-2027",
+    "editoria": "Resumo do Dia",
+    "titulo": "Resumo do Dia (01/01): salário mínimo de R$ 1.743, MEI com teto de R$ 110 mil e LCI e LCA com IR de 5%",
+    "subtitulo": "As três mudanças que já valem neste 1º de janeiro: piso novo puxando INSS e BPC, fôlego maior para o MEI e para o pai, e imposto sobre o rendimento das novas aplicações.",
+    "resumo": "Resumo das três matérias de hoje: mínimo de R$ 1.743, teto do MEI de R$ 110 mil com licença-paternidade de 10 dias e IR de 5% nas novas LCI e LCA.",
+    "autor": "Redação Fato & Valor",
+    "data_publicacao": "2027-01-01T18:00:00-03:00",
+    "imagem": "assets/img/resumo-do-dia-01-01-2027.svg",
+    "imagem_alt": "Mulher de corpo inteiro sentada à mesa da cozinha, com papéis, calculadora, celular e xícara de café, sob luz dourada do fim de tarde",
+    "imagem_legenda": "Fim de tarde de 1º de janeiro é hora de revisar as contas do ano que começa: salário, guia do MEI e extrato do investimento mudaram hoje.",
+    "destaque": false,
+    "tags": [
+      "Resumo do Dia",
+      "Salário mínimo",
+      "MEI",
+      "LCI e LCA",
+      "Bolso",
+      "01/01/2027"
+    ],
+    "card_bolso": "Se você ganha o piso ou recebe benefício no mínimo, são R$ 122 a mais por mês, visíveis no pagamento de fevereiro. Se é MEI, o teto sobe para R$ 110 mil no ano e a guia de INSS vai a R$ 87,15. Se aplica em LCI ou LCA nova, 5% do rendimento fica com o Imposto de Renda; a aplicação antiga segue isenta até vencer.",
+    "impacto_pratico": "Confira em fevereiro o contracheque ou o extrato do benefício da competência de janeiro, com o piso de R$ 1.743. MEI: planeje 2027 pelo teto de R$ 110 mil e pela guia nova. Investidor: antes de aplicar ou reaplicar, compare o rendimento líquido já descontado o IR de 5%; título antigo isento não exige nenhuma providência.",
+    "conteudo": [
+      "O primeiro dia de 2027 não trouxe fato novo depois do meio-dia, mas trouxe três mudanças que já estão valendo e que mexem, ao mesmo tempo, com salário, trabalho por conta própria, família e investimento. Este Resumo do Dia reúne as três matérias publicadas hoje pelo Fato & Valor em um só lugar, com o critério de sempre: o que muda na prática, quanto vale em dinheiro e o que conferir antes de tomar qualquer decisão. Quem ganha o piso, quem é MEI, quem vai ser pai em 2027 e quem aplica em LCI ou LCA encontra aqui o essencial, sem precisar garimpar regra por regra.",
+      "1. Salário mínimo sobe para R$ 1.743 e puxa INSS, BPC e MEI. O novo piso nacional vale desde este 1º de janeiro, fixado pelo Decreto nº 13.219, de 23 de dezembro de 2026. São R$ 122 a mais por mês sobre os R$ 1.621 de 2026, reajuste de cerca de 7,5%, composto pela inflação medida pelo INPC, de 4,89% nos 12 meses até novembro, mais ganho real limitado pela regra fiscal. O valor diário ficou em R$ 58,10 e o valor por hora, em R$ 8,30. O ponto que mais gera confusão é o calendário: o salário de janeiro já é calculado pelo piso novo, mas cai na conta até o quinto dia útil de fevereiro. Quem olhar o pagamento de janeiro, referente a dezembro, ainda verá o valor antigo, e isso não é erro do empregador.",
+      "O efeito do piso novo vai além do contracheque. Aposentadorias, pensões e auxílios do INSS no valor de um salário mínimo passam a R$ 1.743, assim como o Benefício de Prestação Continuada, o BPC, e o piso do seguro-desemprego. Para o aposentado que recebe o mínimo, o reajuste aparece no benefício da competência de janeiro, pago entre o fim de janeiro e o começo de fevereiro conforme o número final do benefício. Do outro lado da conta, quem contribui sobre o piso paga um pouco mais: a parcela de INSS do MEI sobe de R$ 81,05 para R$ 87,15 por mês, porque ela equivale a 5% do salário mínimo. É o mesmo decreto produzindo ganho para quem recebe e custo um pouco maior para quem recolhe.",
+      "2. MEI pode faturar até R$ 110 mil e licença-paternidade dobra para 10 dias. A segunda matéria do dia junta duas mudanças de públicos diferentes que começaram juntas. Pela Lei Complementar nº 238, de 21 de outubro de 2026, o limite anual de faturamento do Microempreendedor Individual subiu de R$ 81 mil para R$ 110 mil em 2027, o equivalente a cerca de R$ 9.166,67 por mês em média, com degrau já previsto de R$ 140 mil a partir de 2028. Para o pequeno negócio que recusava serviço no fim do ano para não estourar o teto, são R$ 29 mil a mais de espaço para vender dentro da regra. A mesma lei amplia de um para até dois o número de empregados que o MEI pode contratar com registro, atendendo lojinhas, oficinas e prestadores que precisavam de ajuda sem porte para virar microempresa.",
+      "A outra metade da matéria é tempo de família. A Lei nº 15.371, de 2026, ampliou a licença-paternidade de cinco para dez dias a partir deste 1º de janeiro, sem desconto no salário. Vale para nascimento, adoção ou guarda judicial, e o pai precisa avisar a empresa e guardar a certidão ou a decisão que comprova o fato. Dez dias ainda são poucos perto da licença-maternidade, mas são o dobro do que existia ontem, e a diferença aparece justamente na primeira semana, quando a casa inteira está se reorganizando. Para o MEI, o cuidado é outro: teto maior e segundo empregado só viram vantagem com a conta completa na ponta do lápis, incluindo encargos, férias e décimo terceiro do funcionário, e com a conferência da regra vigente no Portal do Simples Nacional antes de contratar.",
+      "3. LCI e LCA passam a pagar Imposto de Renda de 5% nas novas aplicações. A terceira matéria do dia é a que mais exige atenção de quem investe. A Lei nº 15.588, de 15 de dezembro de 2026, encerrou a isenção para títulos emitidos e integralizados a partir de 1º de janeiro de 2027: LCI, LCA, CRI, CRA e LIG novos pagam alíquota fixa de 5% sobre o rendimento, retida na fonte pelo banco ou pela corretora. O imposto incide só sobre o ganho, nunca sobre o dinheiro aplicado: numa aplicação nova que renda R$ 10 mil, são R$ 500 de imposto e R$ 9,5 mil de rendimento líquido. Diferente do CDB, cuja alíquota cai conforme o prazo, aqui os 5% são os mesmos para qualquer vencimento.",
+      "O detalhe que separa o investidor bem informado do apressado é a data da aplicação. Quem já tinha LCI ou LCA até 31 de dezembro de 2026 continua isento até o vencimento do título, sem precisar fazer nada. A regra nova só alcança a aplicação feita de hoje em diante, inclusive a reaplicação do dinheiro de um título antigo que venceu. Na prática, 2027 começa com duas LCI convivendo na mesma carteira: a antiga, isenta, e a nova, tributada. Isso muda a comparação com CDB e Tesouro Direto: a taxa anunciada da LCI nova não é mais o valor final, e a decisão certa passa a comparar sempre o rendimento líquido, já descontado o imposto, junto com prazo e liquidez de cada opção.",
+      "Juntando as três matérias, o retrato do dia é simples de guardar. O piso de R$ 1.743 reajusta salário, benefício e contribuição ao mesmo tempo. O MEI ganha fôlego para faturar até R$ 110 mil e contratar até dois empregados, enquanto o pai ganha dez dias em casa sem perder renda. E o investimento que era isento passa a custar 5% sobre o rendimento nas aplicações novas, sem tocar em quem já estava aplicado. Nenhuma das três mudanças exige correria neste feriado: todas já estão valendo, nenhuma depende de cadastro novo e o que elas pedem é conferência calma nos próximos dias, no contracheque, no extrato do benefício, na guia do DAS e no extrato da corretora."
+    ],
+    "fontes": [
+      "<a href=\"https://oportavoz.com.br/noticia/salario-minimo-sobe-para-r-1-743-e-outras-mudancas-valem-em-2027-d521a257\" target=\"_blank\" rel=\"noopener\">O Porta-Voz</a>",
+      "<a href=\"https://ogazeta.com.br/destaque/2027-comeca-amanha-licenca-paternidade-de-10-dias-mei-com-teto-de-r-110-mil-e-conta-de-luz-sem-taxa-extra/\" target=\"_blank\" rel=\"noopener\">O Gazeta</a>",
+      "<a href=\"http://borainvestir.b3.com.br/tipos-de-investimentos/renda-fixa/lci-lca-e-lc/lci-e-lca-passam-a-pagar-ir-de-5-em-2027-veja-o-que-muda/\" target=\"_blank\" rel=\"noopener\">Bora Investir B3</a>"
+    ]
+  },
+  {
     "id": 15,
     "slug": "salario-minimo-1743-2027-inss-bpc-mei",
     "editoria": "Economia & Bolso",
