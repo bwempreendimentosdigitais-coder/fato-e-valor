@@ -126,7 +126,7 @@ function renderArtigo(artigos) {
     <div class="meta" style="margin-bottom:20px;">Por ${artigo.autor} • ${formatarData(artigo.data_publicacao)}</div>
     <figure style="margin:0 0 24px 0;">
       <img src="${artigo.imagem}" alt="${artigo.imagem_alt}" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;display:block;" onerror="this.parentElement.style.display='none'">
-      <figcaption class="meta" style="margin-top:8px;">${artigo.imagem_alt}</figcaption>
+      <figcaption class="meta" style="margin-top:8px;">${artigo.imagem_legenda || artigo.imagem_alt}</figcaption>
     </figure>
     <div class="article-content">
       ${conteudoHtml}
